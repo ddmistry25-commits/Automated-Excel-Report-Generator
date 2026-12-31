@@ -1,0 +1,1246 @@
+Order ID,Order Date,Customer Name,Product,Category,Region,Quantity,Price,Total Sales
+ORD1104,15-07-2026,nikhil khan,Mixer Grinder,Home Appliances,South,2,6281,12562
+ORD1679,17/03/2026,  Karan Iyer ,Laptop,Electronics,west,1,73236,73236
+ORD2182,16-01-2026,Yash Nair,  Pen Set ,STATIONERY,west,3,176,528
+ORD1650,10-03-2026,Pooja Patel,Study Table,Furniture,West,2,5229,10458
+ORD1698,2026-02-25,anjali singh,Mixer Grinder,Home Appliances,West,2,6882,13764
+ORD1855,17/06/2026,Priya Kumar,Mixer Grinder,  Home Appliances ,Central,1,2831,2831
+ORD1949,07-02-2026,Vikram Chaudhary,T-Shirt,,south,3,1228,3684
+ORD1257,03-01-2026,Nisha Desai,Sofa,FURNITURE,South,3,18587,55761
+ORD1948,2026-10-03,Harsh Khan,Backpack,  Accessories ,Central,3,1184,3552
+ORD1747,20/02/2026,Komal Gupta,Backpack,Accessories,CENTRAL,4,1664,6656
+ORD2083,12-09-2026,Vikram Rathod,Shoes,Clothing,Central,1,3757,3757
+ORD1250,2026-09-22,  Yash Patel ,Shoes,clothing,Central,2,2070,4140
+ORD1181,2026-02-13,Harsh Kumar,Smart Watch,Electronics,East,4,4419,17676
+ORD1335,2026-09-25,Pooja Gupta,shoes,Clothing,West,1,1342,1342
+ORD1537,31/10/2026,Neha Gupta,Laptop,Electronics,  West ,3,74173,222519
+ORD1998,27-11-2026,  Riya Sharma ,T-Shirt,Clothing,North,1,744,744
+ORD1366,23-08-2026,Komal Sharma,STUDY TABLE,Furniture,North,3,7257,21771
+ORD1388,10/04/2026,Harsh Reddy,Laptop,Electronics,West,1,72264,72264
+ORD2128,22/09/2026,Nikhil Kumar,Notebook,Stationery,West,3,102,
+ORD1207,25-09-2026,Tanvi Joshi,  Study Table ,Furniture,South,2,12132,
+ORD1148,26/10/2026,Rohan Mistry,  Mixer Grinder ,Home Appliances,West,2,3451,6902
+ORD1888,14/08/2026,Sneha Verma,Sofa,Furniture,South,3,38236,114708
+ORD1024,2026-10-07,Harsh Nair,Headphones,Electronics,  Central ,2,4869,9738
+ORD1951,29-07-2026,,shoes,  Clothing ,West,3,2138,6414
+ORD1394,09-06-2026,Yash Shah,Shoes,clothing,EAST,5,1391,6955
+ORD1685,29-08-2026,Karan Mistry,  Water Bottle ,  Accessories ,  East ,2,452,904
+ORD1861,2026-02-12,Nisha Mistry,ELECTRIC KETTLE,Home Appliances,East,3,2048,6144
+ORD2151,03/02/2026,kavita solanki,Pen Set,Stationery,South,5,439,2195
+ORD1244,17/09/2026,Karan Mistry,study table,Furniture,Central,2,"₹5,074",10148
+ORD1209,2026-01-02,SIMRAN SHARMA,Smart Watch,  Electronics ,South,5,"₹3,870",19350
+ORD1853,2026-06-01,riya joshi,  Jeans ,  Clothing ,South,3,1870,5610
+ORD2162,10-11-2026,  Arjun Verma ,Backpack,ACCESSORIES,East,1,1879,"₹1,879"
+ORD1072,07-07-2026,Nikhil Joshi,Sofa,Furniture,  South ,3,22330,66990
+ORD1958,2026-01-20,Yash Singh,Study Table,Furniture,South,2,"₹9,269","₹18,538"
+ORD1909,2026-01-08,Aditya Patel,Smartphone,Electronics,South,1,18484,18484
+ORD1961,2026-03-15,Sanjay Khan,LAPTOP,Electronics,Central,,59147,118294
+ORD1522,20-03-2026,VARUN DAS,Laptop,Electronics,  West ,1,48816,48816
+ORD2043,11-08-2026,Simran Parmar,T-Shirt,CLOTHING,West,3,1186,3558
+ORD1378,28-02-2026,Sanjay Nair,Study Table,Furniture,North,1,6023,6023
+ORD1891,04-02-2026,VARUN REDDY,Shoes,Clothing,East,2,1388,2776
+ORD1539,26-05-2026,Tanvi Solanki,T-Shirt,Clothing,South,3,857,2571
+ORD1666,18/09/2026,RIYA IYER,Headphones,Electronics,West,4,1676,
+ORD1380,15/11/2026,aarav das,Office Chair,Furniture,West,1,8322,8422
+ORD1797,23-05-2026,yash parmar,Sofa,Furniture,east,3,"₹32,107",96321
+ORD1292,02-06-2026,  Yash Nair ,Shoes,Clothing,,2,3896,7792
+ORD1330,12-06-2026,Kavita Joshi,Notebook,Stationery,Central,3,138,414
+ORD2167,2026-02-22,Shreya Mehta,Laptop,electronics,North,1,51714,51714
+ORD1598,09-04-2026,Isha Verma,Laptop,  Electronics ,South,2,45477,"₹90,954"
+ORD1301,22-02-2026,Nikhil Joshi,Smartphone,Electronics,  East ,2,33250,66500
+ORD1634,26-08-2026,Amit Joshi,Backpack,Accessories,  West ,1,2387,2387
+ORD1814,2026-09-17,Amit Sharma,Electric Kettle,Home Appliances,  West ,5,1481,7405
+ORD2011,24/11/2026,divya mehta,Office Chair,Furniture,Central,3,10253,30759
+ORD1978,2026-10-31,SANJAY MEHTA,Study Table,Furniture,Central,2,"₹11,686",23372
+ORD2023,2026-09-06,Aarav Iyer,Headphones,Electronics,south,4,1814,"₹7,256"
+ORD1426,2026-06-24,Harsh Das,HEADPHONES,Electronics,East,5,2495,12475
+ORD1913,2026-04-24,Vikram Nair,Sofa,Furniture,central,3,22643,67929
+ORD1452,2026-03-01,Rahul Solanki,Office Chair,Furniture,SOUTH,1,7640,7640
+ORD2018,02-09-2026,Shreya Solanki,water bottle,Accessories,North,5,933,4665
+ORD1296,10-03-2026,Nisha Reddy,WATER BOTTLE,Accessories,West,3,582,1746
+ORD1902,2026-03-21,Varun Chaudhary,Laptop,Electronics,NORTH,3,"₹49,192",147576
+ORD1017,16/05/2026,KAVITA KHAN,  Backpack ,Accessories,  Central ,4,803,3212
+ORD1131,2026-08-22,Shreya Mistry,Notebook,stationery,South,5,201,1005
+ORD1625,2026-05-13,Kavita Verma,  Water Bottle ,Accessories,North,2,₹537,1074
+ORD1377,15/06/2026,Aarav Mehta,office chair,Furniture,West,2,11439,22878
+ORD1690,2026-10-17,Manish Chaudhary,Headphones,Electronics,North,5,"₹4,999","₹24,995"
+ORD2199,2026-10-06,Nisha Kumar,Sofa,Furniture,South,1,44390,
+ORD1874,2026-01-15,Manish Gupta,Backpack,Accessories,South,2,1325,2650
+ORD1651,05/09/2026,arjun shah,Smart Watch,Electronics,North,3,4375,13125
+ORD1062,2026-05-17,Kavita Gupta,Water Bottle,Accessories,Central,5,647,3235
+ORD1759,27/09/2026,Karan Reddy,  Study Table ,Furniture,CENTRAL,3,12305,36915
+ORD1197,2026-05-09,pooja mehta,Jeans,Clothing,  North ,3,1190,3570
+ORD1433,2026-03-06,Karan Joshi,Shoes,Clothing,Central,4,3003,12012
+ORD1673,21/02/2026,  Amit Sharma ,office chair,  Furniture ,NORTH,3,5192,15576
+ORD1952,07-03-2026,Varun Desai,SMARTPHONE,Electronics,North,2,34806,69612
+ORD2154,2026-02-25,Harsh Desai,Sofa,  Furniture ,East,1,23738,23738
+ORD1842,05-09-2026,Amit Gupta,Pen Set,Stationery,North,3,457,1371
+ORD1491,10-06-2026,Kavita Verma,Laptop,Electronics,west,1,46812,46812
+ORD1773,2026-02-09,Arjun Rathod,backpack,Accessories,South,1,1779,1779
+ORD1150,2026-04-03,Kunal Khan,Smartphone,Electronics,East,2,21407,42814
+ORD1145,27/08/2026,Anjali Iyer,T-Shirt,Clothing,Central,1,562,562
+ORD2030,2026-07-28,Kunal Khan,T-Shirt,Clothing,North,3,1346,4538
+ORD1975,2026-09-18,Aarav Kumar,headphones,  Electronics ,  North ,3,4298,12894
+ORD1214,31-07-2026,YASH NAIR,Smartphone,  Electronics ,West,3,19584,"₹58,752"
+ORD1493,2026-04-22,Sneha Mehta,T-Shirt,Clothing,South,4,1456,5824
+ORD1746,2026-03-21,  Varun Joshi ,SHOES,Clothing,South,5,3355,16775
+ORD1299,03-05-2026,Isha Mehta,Pen Set,STATIONERY,Central,1,407,407
+ORD1854,13-02-2026,Sneha Kumar,Backpack,accessories,South,2,1308,2616
+ORD1077,2026-05-22,  Sneha Das ,Pen Set,stationery,NORTH,4,181,724
+ORD1477,2026-01-14,  Amit Parmar ,Smartphone,Electronics,East,2,14235,28470
+ORD2015,23-04-2026,Pooja Khan,Backpack,Accessories,North,4,1870,7480
+ORD1042,27-03-2026,Shreya Singh,Mixer Grinder,Home Appliances,South,3,4598,13894
+ORD1596,20/03/2026,Pooja Mehta,  Laptop ,Electronics,South,2,67196,134392
+ORD2006,21-04-2026,Vikram Khan,smart watch,electronics,East,3,"₹2,437",7211
+ORD1592,2026-05-03,Arjun Rathod,Backpack,Accessories,East,1,2229,"₹2,229"
+ORD1246,2026-05-26,amit patel,jeans,CLOTHING,South,1,2409,2409
+ORD1313,16/03/2026,Komal Parmar,Laptop,Electronics,West,1,"₹71,357",71357
+ORD1785,2026-05-25,Aarav Reddy,Headphones,Electronics,Central,4,3628,14512
+ORD1905,2026-06-28,Rohan Khan,Study Table,FURNITURE,North,1,5639,5639
+ORD1071,12-03-2026,SNEHA PATEL,Sofa,Furniture,East,2,38345,"₹76,690"
+ORD2019,28-10-2026,Yash Nair,  Smart Watch ,electronics,  West ,3,5461,16383
+ORD1058,19/01/2026,Rohan Reddy,Backpack,Accessories,East,5,2465,12325
+ORD2060,10-08-2026,Priya Rathod,Smart Watch,Electronics,Central,2,5590,11180
+ORD1511,2026-06-15,Aarav Verma,Pen Set,  Stationery ,West,1,452,452
+ORD1309,11/05/2026,KUNAL DESAI,Smart Watch,Electronics,North,1,5484,5484
+ORD2174,08/01/2026,KUNAL SHARMA,Backpack,Accessories,WEST,2,1860,"₹3,720"
+ORD1627,05-01-2026,Simran Das,T-Shirt,Clothing,EAST,4,608,2432
+ORD1990,2026-05-17,Sanjay Iyer,  Electric Kettle ,home appliances,South,5,1846,9230
+ORD1284,09/10/2026,Rohan Reddy,Shoes,Clothing,  Central ,5,3308,16540
+ORD1112,22/01/2026,  Komal Gupta ,Sofa,furniture,Central,1,19435,19435
+ORD1594,10/04/2026,Priya Sharma,Backpack,  Accessories ,East,4,1502,6008
+ORD2159,2026-03-16,tanvi mistry,SMART WATCH,electronics,East,3,7504,22512
+ORD1233,2026-01-28,Rahul Shah,Study Table,furniture,  South ,1,11112,11112
+ORD1106,22-07-2026,Pooja Desai,Laptop,Electronics,WEST,1,58595,58495
+ORD2150,2026-04-19,Aditya Nair,Office Chair,Furniture,  Central ,1,11674,"₹11,674"
+ORD1534,24/09/2026,,Smartphone,Electronics,Central,3,32696,98088
+ORD1757,23/08/2026,Aarav Mehta,Pen Set,Stationery,EAST,4,221,884
+ORD1034,2026-04-23,Tanvi Mistry,Smart Watch,Electronics,West,2,"₹8,375",16750
+ORD1777,17-01-2026,,smartphone,Electronics,NORTH,2,33640,67280
+ORD2061,2026-04-11,Shreya Iyer,JEANS,Clothing,East,2,1293,"₹2,586"
+ORD1863,2026-04-02,Kunal Iyer,smart watch,Electronics,  Central ,2,6674,13348
+ORD1661,30/08/2026,Komal Parmar,  Notebook ,Stationery,North,3,134,402
+ORD1590,24-07-2026,Tanvi Desai,  Office Chair ,  Furniture ,Central,1,12301,12301
+ORD1946,07/08/2026,Divya Iyer,Sofa,Furniture,North,3,27599,82797
+ORD1422,13/05/2026,ANJALI DAS,Backpack,ACCESSORIES,North,1,1480,1480
+ORD2183,18/05/2026,Anjali Mistry,Study Table,FURNITURE,west,2,9612,
+ORD1055,28/05/2026,Sneha Das,  Shoes ,  Clothing ,East,5,3736,18680
+ORD1108,2026-01-25,Divya Parmar,T-Shirt,Clothing,West,1,₹807,807
+ORD1333,2026-01-15,Isha Nair,Office Chair,FURNITURE,East,1,13629,13629
+ORD1240,17-03-2026,manish solanki,Smart Watch,Electronics,North,1,5394,5394
+ORD2188,04-09-2026,meera mehta,Headphones,  Electronics ,North,1,4793,4793
+ORD1850,17/09/2026,Isha Das,notebook,stationery,North,5,112,560
+ORD1549,2026-02-16,SNEHA RATHOD,Notebook,Stationery,  South ,3,177,531
+ORD1601,04/11/2026,aditya iyer,Study Table,Furniture,South,1,8126,8126
+ORD2187,2026-06-16,  Shreya Reddy ,jeans,Clothing,West,5,1790,8950
+ORD2114,21/04/2026,yash reddy,Laptop,Electronics,North,2,"₹72,592",145184
+ORD1010,24-11-2026,Shreya Shah,Smart Watch,Electronics,South,2,7121,14242
+ORD1726,27/06/2026,Rohan Rathod,Shoes,Clothing,East,3,2424,"₹7,272"
+ORD1322,14/11/2026,meera solanki,smartphone,Electronics,  East ,2,27803,55606
+ORD1368,15-07-2026,isha parmar,Office Chair,Furniture,SOUTH,3,6437,19311
+ORD1955,2026-11-02,  Isha Mistry ,MIXER GRINDER,Home Appliances,south,4,3668,14672
+ORD1147,28-09-2026,POOJA VERMA,Headphones,ELECTRONICS,Central,4,3151,12604
+ORD1345,13/07/2026,nisha kumar,Sofa,FURNITURE,EAST,3,18699,56097
+ORD1778,15/11/2026,Simran Khan,laptop,Electronics,North,3,56172,168516
+ORD1481,2026-06-14,Aarav Solanki,Pen Set,Stationery,North,3,542,1626
+ORD1740,05-06-2026,Rahul Das,Office Chair,  Furniture ,West,1,6537,6537
+ORD1327,25/01/2026,  Sneha Mehta ,Jeans,clothing,North,5,2150,10750
+ORD1304,2026-01-23,MANISH SOLANKI,WATER BOTTLE,Accessories,South,2,321,642
+ORD1550,30/01/2026,Amit Singh,Notebook,  Stationery ,east,1,126,126
+ORD1399,2026-09-07,Rohan Chaudhary,Notebook,STATIONERY,  North ,4,163,652
+ORD1798,29-04-2026,  Arjun Kumar ,Jeans,Clothing,North,1,2240,2240
+ORD1950,01/04/2026,Harsh Desai,T-Shirt,clothing,East,3,1174,3522
+ORD1739,31-08-2026,Aarav Chaudhary,Laptop,Electronics,SOUTH,2,64464,129428
+ORD2187,2026-06-16,  Shreya Reddy ,jeans,Clothing,West,5,1790,8950
+ORD1635,2026-10-31,Amit Chaudhary,Electric Kettle,Home Appliances,West,1,1459,1459
+ORD1694,15/03/2026,RIYA VERMA,electric kettle,Home Appliances,  West ,1,"₹1,098",1098
+ORD2003,04/07/2026,  Priya Desai ,  Sofa ,Furniture,Central,2,37439,74878
+ORD2144,2026-03-22,Shreya Parmar,  Water Bottle ,accessories,  Central ,2,498,996
+ORD1709,25-04-2026,Kavita Joshi,  Backpack ,Accessories,  East ,3,814,2442
+ORD1231,2026-07-12,  Harsh Chaudhary ,Backpack,accessories,central,5,1518,7590
+ORD1346,21-05-2026,komal rathod,Pen Set,  Stationery ,South,4,₹315,1260
+ORD2012,14-02-2026,Arjun Kumar,Water Bottle,Accessories,East,4,667,2668
+ORD1019,21-01-2026,Rohan Khan,t-shirt,clothing,CENTRAL,5,1091,5455
+ORD1169,2026-06-27,Sneha Khan,Office Chair,Furniture,  South ,3,6283,18849
+ORD1844,14/03/2026,SANJAY IYER,smartphone,ELECTRONICS,South,2,,29924
+ORD1186,2026-03-01,Pooja Kumar,Smart Watch,Electronics,Central,3,3953,11859
+ORD1384,21/05/2026,Nikhil Khan,Electric Kettle,Home Appliances,  Central ,1,1174,1174
+ORD2080,2026-06-20,Divya Solanki,Mixer Grinder,home appliances,north,3,2863,8589
+ORD1470,2026-02-04,HARSH SOLANKI,T-Shirt,  Clothing ,North,5,1016,5080
+ORD1659,10-01-2026,Vikram Verma,sofa,Furniture,  North ,2,22790,45580
+ORD1750,20/09/2026,Karan Parmar,SHOES,Clothing,Central,5,2292,11460
+ORD1810,21-04-2026,  Nisha Desai ,Pen Set,Stationery,NORTH,4,₹319,"₹1,276"
+ORD1699,2026-08-21,Riya Kumar,Electric Kettle,  Home Appliances ,West,3,1133,3399
+ORD1989,2026-11-09,Harsh Desai,T-Shirt,CLOTHING,West,5,1224,6120
+ORD2121,22-07-2026,MANISH KUMAR,Smart Watch,Electronics,North,2,6587,13174
+ORD1171,2026-11-21,Nisha Iyer,Jeans,  Clothing ,  East ,4,1314,"₹5,256"
+ORD1967,11-06-2026,Yash Das,HEADPHONES,Electronics,WEST,5,2485,12425
+ORD1555,09-11-2026,tanvi reddy,Jeans,Clothing,EAST,2,1883,3766
+ORD1791,04-08-2026,Karan Solanki,  Smart Watch ,ELECTRONICS,west,4,2666,10664
+ORD1113,2026-05-20,Tanvi Nair,Smartphone,Electronics,West,2,33487,66974
+ORD1480,19-10-2026,Meera Rathod,Backpack,Accessories,Central,1,1797,1797
+ORD1503,2026-05-15,  Shreya Das ,OFFICE CHAIR,Furniture,South,2,5470,10940
+ORD1159,02-03-2026,kunal chaudhary,Laptop,electronics,South,1,51940,51940
+ORD1349,25/11/2026,isha chaudhary,Smart Watch,  Electronics ,Central,5,2259,11295
+ORD2008,2026-04-21,AMIT IYER,  Electric Kettle ,Home Appliances,North,2,"₹1,028",2056
+ORD1344,2026-11-27,Varun Rathod,Smartphone,Electronics,North,2,13958,27916
+ORD1138,12-05-2026,meera shah,  Headphones ,Electronics,south,4,2417,9668
+ORD1964,22/04/2026,  Riya Mehta ,WATER BOTTLE,Accessories,WEST,2,351,702
+ORD1718,06/03/2026,arjun chaudhary,Office Chair,Furniture,South,1,8599,8599
+ORD2163,25/11/2026,  Aditya Kumar ,Sofa,Furniture,north,2,37086,74172
+ORD2007,16/01/2026,Anjali Sharma,Sofa,furniture,North,3,"₹21,942",65826
+ORD2088,24-03-2026,  Harsh Rathod ,Study Table,Furniture,South,2,6387,12774
+ORD2112,2026-04-20,Pooja Singh,Mixer Grinder,Home Appliances,North,2,3610,7220
+ORD1672,2026-03-25,Harsh Iyer,Shoes,Clothing,Central,3,1385,4155
+ORD1928,02/04/2026,Shreya Verma,Shoes,CLOTHING,South,5,"₹3,592",17960
+ORD1786,2026-05-29,Komal Solanki,Study Table,Furniture,North,1,10033,10033
+ORD1038,30/06/2026,Kunal Iyer,Backpack,accessories,West,1,1775,1775
+ORD1382,05/11/2026,rahul verma,Smartphone,Electronics,North,,33856,101568
+ORD1665,21-05-2026,KARAN GUPTA,Laptop,Electronics,North,3,50470,"₹151,410"
+ORD1865,20/02/2026,MANISH KHAN,Notebook,Stationery,West,2,198,396
+ORD1167,2026-09-28,Neha Shah,Notebook,Stationery,  Central ,1,224,₹224
+ORD1074,2026-08-30,Shreya Rathod,Pen Set,stationery,East,2,205,410
+ORD1268,2026-08-14,Rohan Joshi,Electric Kettle,home appliances,East,4,"₹1,130",4520
+ORD1360,11-08-2026,KARAN KUMAR,Headphones,Electronics,west,,2631,13155
+ORD1079,2026-01-14,AARAV NAIR,Study Table,  Furniture ,  South ,3,5800,"₹17,400"
+ORD1580,12/06/2026,Amit Sharma,water bottle,Accessories,South,4,675,2700
+ORD1813,04/06/2026,sanjay shah,  Water Bottle ,Accessories,North,1,823,823
+ORD1174,07-05-2026,  Aditya Chaudhary ,Headphones,Electronics,Central,3,2478,7434
+ORD1009,17-05-2026,Rahul Singh,smart watch,Electronics,EAST,3,7583,22749
+ORD1735,10/04/2026,Vikram Iyer,Backpack,Accessories,South,4,2298,9192
+ORD1616,13/05/2026,Sanjay Parmar,smartphone,Electronics,North,1,17987,17987
+ORD1467,2026-04-24,Simran Kumar,Shoes,  Clothing ,  South ,1,1416,1416
+ORD1942,18/03/2026,AARAV PARMAR,Mixer Grinder,Home Appliances,  North ,5,3953,19765
+ORD2094,26-09-2026,shreya singh,STUDY TABLE,Furniture,East,1,5523,5523
+ORD1252,19/02/2026,Karan Joshi,  Study Table ,Furniture,Central,2,6966,13932
+ORD1084,17/02/2026,Sneha Nair,HEADPHONES,Electronics,South,1,1372,1372
+ORD1287,11-07-2026,Tanvi Mistry,  Shoes ,  Clothing ,West,5,1400,7000
+ORD1060,09-06-2026,Aarav Rathod,  T-Shirt ,Clothing,West,2,,2450
+ORD1494,01-09-2026,  Neha Joshi ,Notebook,Stationery,,4,219,876
+ORD1318,2026-09-05,Kunal Reddy,mixer grinder,Home Appliances,West,3,,16764
+ORD1868,25-08-2026,aditya singh,T-Shirt,  Clothing ,Central,2,1314,2628
+ORD2020,21/08/2026,Nisha Reddy,T-Shirt,Clothing,South,1,1240,1240
+ORD1820,16-10-2026,Anjali Kumar,Notebook,stationery,East,3,237,711
+ORD1523,10/08/2026,Simran Chaudhary,Laptop,Electronics,Central,3,48364,145092
+ORD1080,2026-10-31,Sanjay Mistry,Mixer Grinder,Home Appliances,South,3,5464,"₹16,392"
+ORD2001,11-07-2026,Amit Mehta,Shoes,Clothing,South,5,2387,11935
+ORD1132,03/06/2026,harsh sharma,Electric Kettle,Home Appliances,East,5,2350,11750
+ORD1901,30-11-2026,Tanvi Iyer,  Shoes ,Clothing,,1,"₹2,238",2238
+ORD2092,23/11/2026,  Neha Gupta ,smart watch,Electronics,CENTRAL,1,7118,7118
+ORD2004,18-07-2026,Rahul Das,sofa,Furniture,West,3,34370,103110
+ORD2122,2026-10-10,Rahul Mistry,  Headphones ,Electronics,Central,5,"₹1,988",9940
+ORD2103,21/05/2026,Isha Shah,Backpack,Accessories,South,5,2149,10745
+ORD1682,01/05/2026,  Aarav Shah ,T-Shirt,Clothing,North,1,1218,1218
+ORD1700,2026-01-28,  Simran Sharma ,Water Bottle,accessories,West,2,783,1566
+ORD1119,03-02-2026,Riya Gupta,Notebook,Stationery,EAST,3,250,750
+ORD1385,12/06/2026,Nikhil Solanki,Shoes,Clothing,CENTRAL,5,3048,15240
+ORD1535,2026-11-26,Yash Rathod,Office Chair,Furniture,CENTRAL,2,11617,23234
+ORD1483,05-08-2026,Nikhil Khan,Notebook,Stationery,East,4,₹89,456
+ORD1789,11-06-2026,Sneha Desai,Pen Set,Stationery,West,4,268,1072
+ORD1536,03/10/2026,Amit Kumar,Shoes,Clothing,CENTRAL,1,1644,1644
+ORD2110,30-08-2026,vikram desai,Pen Set,stationery,East,4,₹199,796
+ORD1692,19-03-2026,Sanjay Verma,SMARTPHONE,Electronics,North,1,21506,21506
+ORD2140,16/09/2026,Kunal Reddy,Headphones,Electronics,  West ,5,"₹4,759",23795
+ORD1270,2026-09-11,rohan chaudhary,Study Table,Furniture,east,2,12282,24564
+ORD1838,2026-10-19,Varun Khan,Backpack,Accessories,East,5,1117,5585
+ORD1969,11/03/2026,Meera Iyer,Smart Watch,Electronics,WEST,1,8189,"₹8,189"
+ORD1670,15-07-2026,ARJUN PARMAR,Smart Watch,Electronics,Central,3,7918,
+ORD1123,22-11-2026,Arjun Kumar,Headphones,ELECTRONICS,East,2,2025,"₹4,050"
+ORD1533,2026-02-05,Rahul Reddy,Laptop,Electronics,West,3,68515,205545
+ORD1389,29-01-2026,Kavita Solanki,Notebook,Stationery,  East ,4,198,₹792
+ORD1189,2026-09-19,Manish Singh,  Mixer Grinder ,Home Appliances,East,3,6556,19668
+ORD1420,04-03-2026,Sneha Verma,Sofa,Furniture,Central,3,37640,112920
+ORD1398,26-11-2026,Kunal Das,Mixer Grinder,Home Appliances,West,3,5041,15123
+ORD1652,2026-09-07,Pooja Sharma,Smartphone,Electronics,  Central ,3,27173,81519
+ORD2090,25/11/2026,Vikram Patel,Mixer Grinder,Home Appliances,North,2,5671,"₹11,342"
+ORD1984,19-03-2026,,Water Bottle,ACCESSORIES,North,2,₹976,1952
+ORD1927,06/09/2026,  Rahul Das ,Backpack,Accessories,East,3,1213,3639
+ORD2145,02/10/2026,Nisha Patel,Shoes,Clothing,East,5,1831,9155
+ORD2080,2026-06-20,Divya Solanki,Mixer Grinder,home appliances,north,3,2863,8589
+ORD1941,2026-03-30,Aditya Parmar,Pen Set,Stationery,West,1,589,589
+ORD1314,31-03-2026,meera das,  Shoes ,Clothing,North,1,3746,3746
+ORD1085,04/11/2026,Pooja Singh,Water Bottle,Accessories,  Central ,3,351,1053
+ORD1462,03/03/2026,nikhil solanki,Jeans,CLOTHING,NORTH,4,2285,9140
+ORD1771,08/07/2026,  Vikram Reddy ,Mixer Grinder,Home Appliances,West,5,3465,17325
+ORD2035,09/04/2026,Nikhil Khan,Sofa,FURNITURE,East,2,29420,58840
+ORD1229,24-04-2026,Manish Singh,STUDY TABLE,Furniture,  West ,3,9212,27636
+ORD1649,01-10-2026,POOJA DESAI,Laptop,Electronics,Central,2,68401,"₹136,802"
+ORD1007,07-05-2026,Riya Rathod,Office Chair,FURNITURE,East,1,9338,9338
+ORD1581,2026-04-27,Sneha Verma,headphones,Electronics,East,3,"₹4,217",12651
+ORD1184,2026-10-23,Tanvi Rathod,Jeans,Clothing,south,1,2440,2440
+ORD1089,15/08/2026,Arjun Shah,Water Bottle,Accessories,  Central ,5,796,3980
+ORD1381,2026-01-04,  Yash Rathod ,HEADPHONES,Electronics,  East ,5,3461,17305
+ORD1101,2026-06-08,vikram reddy,Pen Set,Stationery,West,3,159,477
+ORD1889,08/05/2026,Shreya Solanki,Backpack,accessories,West,4,"₹2,207","₹8,828"
+ORD1254,29/09/2026,Divya Patel,Smart Watch,Electronics,south,2,7575,15150
+ORD1887,10-01-2026,Vikram Shah,Office Chair,Furniture,EAST,2,12484,24968
+ORD2146,2026-02-19,NISHA KUMAR,Smartphone,Electronics,WEST,3,29017,"₹87,051"
+ORD1407,20/03/2026,Simran Kumar,Pen Set,Stationery,SOUTH,,₹580,2320
+ORD1303,05-07-2026,Varun Singh,Office Chair,Furniture,South,1,8061,8061
+ORD1944,03/02/2026,Neha Nair,Smart Watch,Electronics,South,3,7477,22431
+ORD2000,2026-09-09,Pooja Verma,SOFA,  Furniture ,Central,3,25520,76560
+ORD1275,05/03/2026,  Sanjay Solanki ,Water Bottle,Accessories,Central,5,346,1730
+ORD1623,2026-01-15,Komal Reddy,Headphones,ELECTRONICS,WEST,4,1431,5724
+ORD1917,05-03-2026,Nisha Solanki,Jeans,Clothing,South,4,1286,5144
+ORD1199,22/02/2026,Pooja Gupta,Headphones,  Electronics ,South,1,3992,3992
+ORD1899,2026-09-22,Anjali Shah,Study Table,FURNITURE,  North ,3,12300,36900
+ORD1839,18/04/2026,VIKRAM DAS,JEANS,Clothing,East,5,"₹1,184",5920
+ORD1375,22-07-2026,priya rathod,T-Shirt,clothing,West,5,1030,5150
+ORD2021,31-10-2026,Kunal Sharma,Smart Watch,Electronics,Central,2,2083,4166
+ORD1792,2026-03-06,Harsh Khan,Electric Kettle,Home Appliances,North,1,2420,2420
+ORD1680,04/04/2026,Pooja Reddy,Headphones,Electronics,West,2,2322,4644
+ORD2111,22-02-2026,Yash Kumar,Laptop,  Electronics ,South,1,67601,"₹67,601"
+ORD1144,2026-05-08,Arjun Iyer,Office Chair,furniture,South,2,12821,25642
+ORD1640,21-04-2026,pooja joshi,Office Chair,FURNITURE,South,3,14864,44592
+ORD1836,09/03/2026,priya iyer,SOFA,Furniture,EAST,3,42491,127473
+ORD1582,12-03-2026,Nisha Rathod,Jeans,Clothing,East,5,"₹1,389",6945
+ORD1441,2026-08-02,Priya Chaudhary,Office Chair,Furniture,central,,"₹14,398",14398
+ORD2100,2026-11-12,Varun Khan,SHOES,clothing,EAST,2,2402,4804
+ORD2044,2026-05-20,Yash Chaudhary,Backpack,Accessories,West,5,846,4230
+ORD2029,2026-09-19,simran verma,Headphones,Electronics,West,2,1597,3194
+ORD1761,10/11/2026,  Sneha Patel ,WATER BOTTLE,  Accessories ,North,1,364,364
+ORD1495,03/05/2026,Riya Iyer,Smartphone,electronics,East,3,34632,103896
+ORD1747,20/02/2026,Komal Gupta,Backpack,Accessories,CENTRAL,4,1664,6656
+ORD1547,2026-10-23,Manish Mistry,SOFA,,South,3,38273,115319
+ORD1428,2026-01-09,Rahul Patel,Electric Kettle,Home Appliances,East,4,1992,"₹7,968"
+ORD1985,07-09-2026,Nisha Chaudhary,Jeans,  Clothing ,West,2,1465,2930
+ORD1232,29/03/2026,Anjali Verma,Smart Watch,Electronics,Central,3,2606,7818
+ORD1614,2026-06-26,Arjun Shah,  Headphones ,Electronics,West,5,1446,"₹7,230"
+ORD1372,06/11/2026,VARUN NAIR,  Electric Kettle ,Home Appliances,  South ,5,1173,5865
+ORD1276,2026-03-07,Amit Parmar,Study Table,Furniture,central,3,6844,20532
+ORD1090,2026-01-04,Kavita Shah,Backpack,ACCESSORIES,South,1,2026,2026
+ORD2071,25/02/2026,MANISH GUPTA,Backpack,Accessories,CENTRAL,4,2486,"₹9,944"
+ORD1675,17-05-2026,Riya Singh,Smartphone,ELECTRONICS,North,3,29810,89430
+ORD1800,10/09/2026,  Rohan Kumar ,Smart Watch,Electronics,East,2,5639,11278
+ORD1337,20/05/2026,aditya rathod,T-Shirt,Clothing,east,5,1028,5140
+ORD1005,01-10-2026,Neha Mehta,Headphones,Electronics,West,2,3494,6988
+ORD1324,10/11/2026,Anjali Rathod,Smart Watch,ELECTRONICS,East,3,4664,13992
+ORD1118,2026-08-17,SHREYA GUPTA,Smart Watch,Electronics,West,3,4143,12429
+ORD1178,01-10-2026,Komal Khan,Electric Kettle,Home Appliances,  Central ,4,"₹2,091",8364
+ORD1872,16/08/2026,TANVI DAS,jeans,clothing,East,3,1700,5100
+ORD1531,14/04/2026,DIVYA SHARMA,notebook,Stationery,South,1,115,115
+ORD1172,12-10-2026,Divya Singh,Water Bottle,  Accessories ,North,5,₹758,3790
+ORD1806,04/11/2026,Isha Desai,  Office Chair ,Furniture,north,2,12924,25848
+ORD1957,05-11-2026,Kavita Rathod,Mixer Grinder,Home Appliances,South,2,3067,6134
+ORD2005,2026-02-24,  Simran Sharma ,T-Shirt,Clothing,Central,5,₹578,"₹2,890"
+ORD2079,28-09-2026,Shreya Parmar,Jeans,Clothing,South,4,2086,8344
+ORD1173,05-05-2026,NIKHIL MEHTA,HEADPHONES,electronics,west,5,3967,19835
+ORD2158,2026-05-17,Tanvi Rathod,OFFICE CHAIR,Furniture,West,3,12112,36336
+ORD1476,05/11/2026,Meera Mistry,backpack,Accessories,  East ,4,1528,6112
+ORD1829,2026-04-10,Manish Gupta,Mixer Grinder,  Home Appliances ,east,3,"₹5,456",16368
+ORD1689,2026-05-25,RIYA SINGH,NOTEBOOK,Stationery,north,2,87,₹174
+ORD1424,19/07/2026,Karan Reddy,Laptop,Electronics,West,3,46239,138717
+ORD1208,02/02/2026,Varun Solanki,WATER BOTTLE,ACCESSORIES,North,5,577,2885
+ORD2147,2026-02-15,Amit Kumar,Backpack,accessories,West,5,"₹1,613",8065
+ORD2196,2026-06-12,Vikram Sharma,Smart Watch,ELECTRONICS,  East ,2,8546,"₹17,092"
+ORD1332,2026-09-26,sneha joshi,smartphone,electronics,Central,2,12863,25726
+ORD1513,2026-04-17,amit iyer,Backpack,Accessories,East,1,981,981
+ORD2025,18/01/2026,Divya Rathod,Smart Watch,Electronics,west,2,"₹5,428","₹10,856"
+ORD1006,11/06/2026,ARJUN VERMA,T-Shirt,Clothing,South,1,1340,1340
+ORD1802,2026-01-05,Karan Solanki,Smartphone,ELECTRONICS,West,3,32791,98373
+ORD1454,31/08/2026,Kunal Solanki,  Notebook ,Stationery,  South ,3,245,735
+ORD1099,17/07/2026,Arjun Parmar,Notebook,Stationery,South,5,104,520
+ORD2041,2026-05-02,Aarav Rathod,JEANS,Clothing,Central,3,2130,6390
+ORD1591,02/06/2026,Shreya Mehta,Mixer Grinder,HOME APPLIANCES,West,3,5339,16017
+ORD1158,2026-11-05,SIMRAN VERMA,BACKPACK,Accessories,south,5,2178,10890
+ORD2161,01/03/2026,Nikhil Shah,Backpack,  Accessories ,North,1,,927
+ORD1293,19/04/2026,YASH MISTRY,SHOES,Clothing,South,3,2159,6477
+ORD1015,01/02/2026,Nisha Reddy,mixer grinder,home appliances,North,1,2942,2942
+ORD2129,29-03-2026,AMIT PATEL,Smartphone,Electronics,Central,2,23999,47998
+ORD1932,09/08/2026,Pooja Desai,Pen Set,Stationery,East,3,561,"₹1,683"
+ORD2134,11/07/2026,Simran Patel,Backpack,accessories,South,3,1119,3357
+ORD1251,26-10-2026,Manish Shah,Backpack,,East,1,1594,1594
+ORD1617,2026-01-05,Arjun Sharma,Electric Kettle,Home Appliances,Central,1,1892,"₹1,892"
+ORD1416,01-09-2026,KUNAL RATHOD,Backpack,  Accessories ,South,3,1774,5322
+ORD1818,06-08-2026,ROHAN IYER,Headphones,Electronics,  South ,1,4772,4772
+ORD2120,01/06/2026,Kunal Rathod,Laptop,electronics,West,2,51431,102862
+ORD1008,2026-11-18,Tanvi Khan,Smartphone,Electronics,  Central ,1,"₹15,592",15592
+ORD1144,2026-05-08,Arjun Iyer,Office Chair,furniture,South,2,12821,25642
+ORD1135,15/10/2026,Isha Chaudhary,Office Chair,Furniture,Central,1,13497,13497
+ORD1224,18/07/2026,Komal Mehta,Smartphone,Electronics,South,3,19189,57567
+ORD1920,2026-08-04,Aditya Singh,Electric Kettle,Home Appliances,east,4,2335,9340
+ORD1704,22-04-2026,VIKRAM KHAN,MIXER GRINDER,Home Appliances,Central,1,3297,3297
+ORD1401,30/10/2026,Tanvi Khan,  Sofa ,Furniture,Central,3,44670,134010
+ORD1543,06/06/2026,Kavita Gupta,Office Chair,furniture,west,2,"₹6,928",13856
+ORD1221,2026-11-12,aditya gupta,SMARTPHONE,ELECTRONICS,West,3,32123,96369
+ORD1223,30/01/2026,Nikhil Nair,t-shirt,Clothing,Central,3,529,1587
+ORD1923,27-06-2026,Tanvi Das,Water Bottle,Accessories,West,1,702,702
+ORD2149,2026-03-01,Kavita Rathod,jeans,Clothing,North,1,1593,1593
+ORD1764,20/10/2026,  Nikhil Nair ,Electric Kettle,Home Appliances,  East ,2,1288,2576
+ORD1415,2026-07-16,Isha Das,Electric Kettle,  Home Appliances ,SOUTH,4,2440,9760
+ORD2156,23/04/2026,Isha Parmar,T-Shirt,  Clothing ,East,5,1031,5155
+ORD1620,2026-04-07,Aditya Reddy,Electric Kettle,home appliances,North,4,1953,7812
+ORD1727,2026-01-15,Priya Sharma,PEN SET,STATIONERY,South,1,466,466
+ORD1025,22/02/2026,kunal rathod,PEN SET,Stationery,WEST,2,257,514
+ORD1561,2026-08-21,Divya Patel,Jeans,Clothing,East,5,2393,11965
+ORD2031,03-09-2026,Tanvi Mistry,t-shirt,Clothing,West,2,1265,2530
+ORD1996,2026-02-02,Karan Kumar,Smartphone,Electronics,North,2,16321,32642
+ORD1608,03-06-2026,Riya Kumar,Backpack,Accessories,  Central ,1,1674,1674
+ORD1790,28-04-2026,Harsh Kumar,T-Shirt,Clothing,Central,4,958,3832
+ORD1564,2026-08-31,Rahul Patel,Jeans,  Clothing ,East,1,1505,1505
+ORD1999,15/06/2026,Kunal Iyer,Office Chair,  Furniture ,North,2,13200,26900
+ORD1633,29/11/2026,manish khan,Smartphone,Electronics,South,3,15845,47535
+ORD2170,13-09-2026,,Office Chair,Furniture,South,3,"₹12,588",37764
+ORD1336,08/10/2026,Vikram Khan,T-Shirt,clothing,  Central ,1,1314,1314
+ORD1816,12/11/2026,Nikhil Solanki,Headphones,  Electronics ,South,4,"₹1,577",6308
+ORD1013,29-10-2026,  Neha Solanki ,  Headphones ,Electronics,South,1,"₹2,383",2383
+ORD1525,24/03/2026,Nisha Shah,Mixer Grinder,Home Appliances,West,1,6072,6072
+ORD1835,30-10-2026,Aarav Mehta,headphones,Electronics,North,3,1759,5277
+ORD1589,08/06/2026,Harsh Chaudhary,Sofa,furniture,  South ,1,22257,22257
+ORD1195,19/04/2026,Arjun Reddy,Backpack,Accessories,  East ,4,1245,4980
+ORD1519,2026-04-19,  Rohan Parmar ,  Jeans ,CLOTHING,East,2,1698,3396
+ORD1638,06-07-2026,Anjali Khan,smart watch,Electronics,NORTH,2,6145,"₹12,290"
+ORD2180,09-02-2026,Rohan Das,Mixer Grinder,Home Appliances,West,4,4750,19000
+ORD1573,2026-07-04,AARAV SHAH,Sofa,furniture,SOUTH,3,38687,116061
+ORD1910,21-08-2026,Arjun Rathod,Backpack,Accessories,west,2,1724,3448
+ORD2104,02/01/2026,Sanjay Mehta,WATER BOTTLE,  Accessories ,north,3,349,1047
+ORD2113,2026-11-10,  Rohan Joshi ,Headphones,Electronics,Central,2,2394,4788
+ORD1648,18-09-2026,Karan Chaudhary,Electric Kettle,Home Appliances,West,4,920,3680
+ORD2033,19/09/2026,Amit Solanki,Notebook,  Stationery ,Central,4,158,632
+ORD2074,07/02/2026,KUNAL REDDY,Office Chair,Furniture,East,3,7445,22335
+ORD1636,02-10-2026,Meera Verma,Laptop,ELECTRONICS,Central,3,57903,173709
+ORD1211,27/08/2026,kunal gupta,Smartphone,Electronics,east,1,"₹25,137",25137
+ORD1697,2026-01-05,simran singh,T-Shirt,Clothing,East,5,1215,6075
+ORD1443,12-03-2026,  Amit Mehta ,Laptop,Electronics,  East ,2,59904,120308
+ORD1775,2026-04-18,Pooja Kumar,  T-Shirt ,Clothing,  North ,5,811,4055
+ORD1107,29/08/2026,Shreya Sharma,Shoes,Clothing,North,2,"₹3,234",6468
+ORD1720,20/05/2026,Shreya Singh,Mixer Grinder,Home Appliances,Central,3,5970,17910
+ORD1285,19/06/2026,Pooja Gupta,T-Shirt,Clothing,  South ,2,1403,2806
+ORD2142,2026-11-02,Nisha Khan,Electric Kettle,Home Appliances,  North ,3,1439,4317
+ORD1506,15/02/2026,VARUN MISTRY,Notebook,Stationery,West,2,199,398
+ORD1466,2026-03-09,Meera Nair,Mixer Grinder,Home Appliances,EAST,1,3124,3124
+ORD1331,2026-01-12,NISHA DESAI,  Water Bottle ,  Accessories ,East,2,470,940
+ORD1765,2026-06-02,Sneha Chaudhary,headphones,Electronics,  South ,5,"₹1,519",7695
+ORD1707,2026-02-14,Rohan Sharma,Shoes,Clothing,Central,1,3840,3840
+ORD1373,2026-04-14,Rohan Mehta,jeans,Clothing,,2,,3688
+ORD1929,2026-07-17,Simran Gupta,  Pen Set ,Stationery,,2,353,₹706
+ORD2137,2026-11-24,Simran Gupta,NOTEBOOK,Stationery,South,3,89,267
+ORD1488,06/07/2026,Karan Desai,Smartphone,Electronics,South,1,29113,29113
+ORD2097,04/07/2026,riya singh,Electric Kettle,HOME APPLIANCES,East,4,986,3944
+ORD1037,19-06-2026,Sanjay Khan,Headphones,Electronics,North,4,2698,10792
+ORD1879,10/10/2026,ROHAN SHAH,smartphone,Electronics,North,2,31960,63920
+ORD1939,01-04-2026,Divya Joshi,Smart Watch,  Electronics ,West,3,"₹4,548",13644
+ORD1695,31/08/2026,Kunal Das,study table,Furniture,South,2,11547,23094
+ORD1356,17-02-2026,AMIT SOLANKI,T-Shirt,Clothing,South,3,761,2283
+ORD1453,01/10/2026,Sneha Sharma,MIXER GRINDER,Home Appliances,West,1,6921,6921
+ORD1977,2026-02-16,Divya Desai,Headphones,ELECTRONICS,South,1,"₹1,759","₹1,759"
+ORD1127,17-06-2026,Nisha Reddy,water bottle,  Accessories ,South,2,553,1106
+ORD1674,24-02-2026,Nisha Reddy,LAPTOP,Electronics,NORTH,1,70965,70965
+ORD1245,26-08-2026,Amit Singh,Sofa,Furniture,North,2,26977,53954
+ORD1400,2026-11-29,tanvi gupta,SMART WATCH,Electronics,  Central ,5,4668,23340
+ORD1352,23/10/2026,Isha Das,Smart Watch,ELECTRONICS,West,3,8276,24828
+ORD1030,29/07/2026,Amit Gupta,Shoes,Clothing,central,3,3376,10128
+ORD1991,05-09-2026,,Notebook,STATIONERY,East,5,171,855
+ORD1348,29-07-2026,RAHUL SINGH,Office Chair,FURNITURE,North,2,9637,"₹19,274"
+ORD2091,2026-02-13,Harsh Singh,Laptop,Electronics,Central,2,55327,110654
+ORD1947,2026-01-22,rohan gupta,  Shoes ,  Clothing ,Central,5,1524,7620
+ORD2095,22/05/2026,Harsh Rathod,Headphones,Electronics,Central,1,1947,"₹1,947"
+ORD1315,19/01/2026,Neha Sharma,T-Shirt,CLOTHING,  South ,2,"₹1,128",2256
+ORD1981,13-06-2026,Kunal Nair,Mixer Grinder,Home Appliances,Central,1,2597,"₹2,597"
+ORD1743,19/06/2026,Manish Khan,Jeans,Clothing,East,3,2389,"₹7,167"
+ORD2093,24/05/2026,Simran Khan,Jeans,  Clothing ,north,2,1776,3552
+ORD1338,2026-01-10,Priya Rathod,Electric Kettle,home appliances,NORTH,3,1283,3849
+ORD1654,2026-05-18,SANJAY DAS,WATER BOTTLE,  Accessories ,South,5,485,2925
+ORD1903,19-03-2026,Tanvi Mehta,study table,Furniture,East,3,6860,20580
+ORD1134,14/08/2026,Divya Kumar,Smart Watch,Electronics,  West ,1,3561,3561
+ORD1302,22/09/2026,Pooja Nair,jeans,Clothing,west,2,1769,3438
+ORD2065,27-01-2026,KAVITA JOSHI,Shoes,Clothing,NORTH,4,3342,13368
+ORD1478,12/09/2026,Nikhil Joshi,  Sofa ,Furniture,Central,3,27619,82857
+ORD2021,31-10-2026,Kunal Sharma,Smart Watch,Electronics,Central,2,2083,4166
+ORD1576,18/03/2026,Neha Patel,SOFA,  Furniture ,East,2,35546,71092
+ORD1353,09/10/2026,Simran Nair,Mixer Grinder,HOME APPLIANCES,West,2,5385,10770
+ORD1922,2026-07-15,  Shreya Singh ,Backpack,accessories,Central,5,2041,10205
+ORD1628,08-06-2026,Varun Singh,Smartphone,Electronics,East,2,31624,63248
+ORD1196,2026-01-09,Komal Mehta,Smart Watch,Electronics,west,2,7128,14256
+ORD1919,07-08-2026,Anjali Chaudhary,Jeans,Clothing,East,4,1230,4920
+ORD1160,04-07-2026,Yash Chaudhary,Pen Set,Stationery,West,3,₹307,921
+ORD1226,01/04/2026,Priya Sharma,Office Chair,Furniture,South,3,10581,31743
+ORD1587,23-02-2026,  Riya Mehta ,Shoes,clothing,north,2,1680,3260
+ORD1499,30/07/2026,Sanjay Chaudhary,OFFICE CHAIR,Furniture,SOUTH,3,14731,44193
+ORD1357,2026-06-03,Nisha Solanki,Smart Watch,Electronics,West,3,"₹6,875","₹20,625"
+ORD1203,04/07/2026,Karan Iyer,Headphones,  Electronics ,Central,1,3162,3162
+ORD2178,02-06-2026,Rahul Parmar,Shoes,Clothing,Central,2,3954,"₹7,908"
+ORD2098,2026-08-29,nisha kumar,Smart Watch,Electronics,South,1,7166,7166
+ORD2009,2026-09-03,Tanvi Joshi,Jeans,Clothing,  North ,3,2452,7356
+ORD1667,26/09/2026,  Kavita Desai ,mixer grinder,  Home Appliances ,,3,6626,19878
+ORD1317,2026-09-17,,Jeans,Clothing,Central,4,1357,5428
+ORD2026,2026-03-24,manish mehta,  Office Chair ,Furniture,SOUTH,1,6981,6981
+ORD1340,2026-04-03,yash joshi,Headphones,Electronics,West,4,3223,12892
+ORD1316,09/10/2026,Nisha Rathod,HEADPHONES,Electronics,Central,1,4763,4763
+ORD1217,21/04/2026,karan verma,Shoes,CLOTHING,South,1,3770,3770
+ORD1502,28-05-2026,Meera Iyer,Sofa,FURNITURE,SOUTH,2,24243,48486
+ORD2107,25/09/2026,Varun Singh,  Jeans ,Clothing,  East ,3,2476,
+ORD1193,07-05-2026,Amit Chaudhary,T-Shirt,Clothing,  South ,3,648,1944
+ORD1321,2026-04-14,Harsh Parmar,Jeans,Clothing,East,2,1422,2844
+ORD1936,08-06-2026,Varun Gupta,Sofa,Furniture,East,2,39685,79370
+ORD1471,01/09/2026,Varun Solanki,Sofa,FURNITURE,south,3,34521,103563
+ORD1095,2026-06-11,  Sanjay Verma ,Mixer Grinder,home appliances,West,3,5146,15438
+ORD2063,10-02-2026,,Study Table,Furniture,Central,1,12084,12084
+ORD1681,09/10/2026,Riya Rathod,T-Shirt,Clothing,West,4,891,3564
+ORD1430,22-08-2026,Anjali Solanki,smartphone,Electronics,North,1,22070,22070
+ORD1849,25/03/2026,  Isha Mistry ,Jeans,Clothing,  North ,2,1862,"₹3,724"
+ORD1896,13-04-2026,KOMAL NAIR,  Notebook ,Stationery,Central,4,216,864
+ORD1054,30/04/2026,Tanvi Solanki,Shoes,  Clothing ,SOUTH,1,3158,3158
+ORD2086,2026-04-02,Kunal Das,T-SHIRT,Clothing,east,3,566,1698
+ORD1571,03/08/2026,Anjali Singh,Notebook,Stationery,West,3,237,711
+ORD1212,11-04-2026,Yash Rathod,Pen Set,Stationery,South,4,452,2308
+ORD1139,26-04-2026,Neha Patel,  Smartphone ,Electronics,North,3,33949,101847
+ORD1227,22/06/2026,Rahul Kumar,backpack,Accessories,South,1,1999,1999
+ORD1041,2026-11-29,kunal patel,Smartphone,  Electronics ,North,1,23467,23367
+ORD1140,02-09-2026,Vikram Gupta,water bottle,Accessories,East,4,967,"₹3,868"
+ORD2197,26-09-2026,Amit Iyer,Shoes,Clothing,Central,5,2463,12315
+ORD1075,05/06/2026,Sneha Singh,Office Chair,Furniture,South,1,5741,5741
+ORD1945,16-02-2026,Aditya Reddy,Smart Watch,electronics,CENTRAL,3,8943,26829
+ORD1518,2026-08-25,tanvi mehta,Smart Watch,Electronics,West,3,"₹8,065",24195
+ORD1370,16-03-2026,Aarav Reddy,Smart Watch,Electronics,WEST,3,3507,10521
+ORD1906,29/08/2026,Karan Reddy,Laptop,Electronics,CENTRAL,2,55204,110408
+ORD1444,05-10-2026,Tanvi Shah,Water Bottle,Accessories,  North ,5,575,2875
+ORD1002,29/10/2026,Tanvi Sharma,Water Bottle,  Accessories ,  South ,4,524,2096
+ORD1374,21-07-2026,  Nisha Solanki ,  Backpack ,Accessories,Central,3,2273,6819
+ORD1465,21-03-2026,Neha Shah,Study Table,Furniture,  Central ,1,5677,5677
+ORD1490,2026-04-14,ARJUN KUMAR,Water Bottle,Accessories,North,1,731,731
+ORD1278,2026-11-29,,Shoes,Clothing,East,2,2713,5426
+ORD1811,20-11-2026,Neha Patel,Shoes,Clothing,East,2,1398,2796
+ORD1022,24-02-2026,Riya Kumar,Office Chair,Furniture,east,1,9332,9332
+ORD1834,09/06/2026,Riya Nair,Water Bottle,  Accessories ,  North ,1,476,476
+ORD1280,15-04-2026,Priya Nair,Smartphone,Electronics,west,2,34629,69258
+ORD1612,17/03/2026,Neha Parmar,Jeans,Clothing,Central,4,2238,8852
+ORD1848,2026-04-07,VIKRAM GUPTA,t-shirt,Clothing,West,4,₹640,2560
+ORD2117,31/08/2026,Aarav Mehta,  Office Chair ,FURNITURE,  East ,1,"₹6,035",6035
+ORD1819,17-11-2026,Meera Kumar,Water Bottle,Accessories,central,2,806,"₹1,612"
+ORD2036,05-10-2026,Rahul Shah,Shoes,CLOTHING,West,3,2077,6231
+ORD1359,22-10-2026,  Rohan Desai ,Backpack,  Accessories ,West,5,1711,8555
+ORD1130,21/07/2026,Tanvi Reddy,Smart Watch,  Electronics ,CENTRAL,,3053,3053
+ORD1886,01-07-2026,Rahul Das,Office Chair,Furniture,East,2,10016,20032
+ORD1496,11/05/2026,Rohan Desai,Laptop,Electronics,East,2,74811,149622
+ORD1482,30/07/2026,Priya Desai,Water Bottle,  Accessories ,SOUTH,3,652,1956
+ORD1562,04-08-2026,Sanjay Reddy,T-Shirt,clothing,North,3,547,1641
+ORD1412,05-06-2026,  Tanvi Solanki ,Study Table,Furniture,East,5,"₹4,577",22885
+ORD2138,2026-04-24,Tanvi Singh,Smart Watch,Electronics,North,3,"₹5,232",15696
+ORD1971,30-05-2026,Tanvi Verma,SOFA,Furniture,EAST,2,38782,78064
+ORD2186,08-11-2026,Pooja Singh,T-Shirt,  Clothing ,South,5,850,4250
+ORD1710,23-09-2026,Shreya Reddy,Laptop,Electronics,East,2,50025,100050
+ORD1198,2026-10-31,Nikhil Das,Electric Kettle,Home Appliances,north,2,"₹1,058",2116
+ORD1880,13-06-2026,Rohan Shah,SMART WATCH,Electronics,West,1,6397,"₹6,397"
+ORD1326,18/03/2026,Tanvi Sharma,Sofa,furniture,South,3,22779,68337
+ORD1974,20/09/2026,Divya Reddy,backpack,Accessories,South,3,1486,4458
+ORD2073,08-06-2026,  Rahul Shah ,Backpack,ACCESSORIES,South,2,1655,3310
+ORD1858,2026-07-28,Aarav Khan,  Shoes ,clothing,South,1,2415,2415
+ORD2185,06-04-2026,Kunal Reddy,HEADPHONES,Electronics,west,3,3802,11406
+ORD1149,02-01-2026,Vikram Solanki,Laptop,  Electronics ,North,2,"₹57,974",115948
+ORD1508,2026-03-18,  Neha Mehta ,Mixer Grinder,Home Appliances,North,2,2934,5868
+ORD2175,08/01/2026,  Riya Das ,Backpack,Accessories,  North ,3,2189,6567
+ORD1284,09/10/2026,Rohan Reddy,Shoes,Clothing,  Central ,5,3308,16540
+ORD1369,2026-04-14,Kavita Mistry,Office Chair,FURNITURE,  South ,3,14518,43554
+ORD1658,22-02-2026,,water bottle,ACCESSORIES,  Central ,4,502,2008
+ORD1563,2026-04-11,Rahul Gupta,Headphones,Electronics,North,2,4755,"₹9,510"
+ORD1953,26-05-2026,Kavita Gupta,JEANS,  Clothing ,Central,4,2393,9572
+ORD1940,11-01-2026,  Priya Rathod ,Smart Watch,electronics,North,2,6290,13080
+ORD1097,01-09-2026,Karan Patel,Sofa,FURNITURE,west,3,28535,85605
+ORD1645,07/03/2026,aarav mistry,Backpack,Accessories,South,5,1775,8875
+ORD1329,11/11/2026,Sanjay Kumar,Mixer Grinder,Home Appliances,  South ,4,3141,12564
+ORD1899,2026-09-22,Anjali Shah,Study Table,FURNITURE,  North ,3,12300,36900
+ORD1737,2026-03-29,Pooja Gupta,Jeans,Clothing,Central,2,2013,"₹4,026"
+ORD2042,19/05/2026,SNEHA SINGH,HEADPHONES,electronics,  South ,5,3338,16690
+ORD1594,10/04/2026,Priya Sharma,Backpack,  Accessories ,East,4,1502,6008
+ORD1350,2026-11-24,Pooja Rathod,Electric Kettle,Home Appliances,West,4,1062,4248
+ORD1766,01-10-2026,Neha Mistry,  Study Table ,Furniture,Central,1,8718,8718
+ORD1552,2026-11-30,Kavita Solanki,SMART WATCH,Electronics,WEST,5,4016,20080
+ORD1882,16-05-2026,  Neha Reddy ,Shoes,CLOTHING,  East ,3,3942,11826
+ORD1219,2026-05-13,Aarav Verma,Headphones,Electronics,  South ,5,3384,16920
+ORD1926,30-06-2026,Riya Desai,electric kettle,Home Appliances,EAST,3,1081,3243
+ORD1970,18/10/2026,yash reddy,Laptop,ELECTRONICS,North,3,61114,"₹183,342"
+ORD1418,27/10/2026,Sanjay Desai,jeans,  Clothing ,  Central ,3,1200,3600
+ORD1916,2026-03-13,Meera Mehta,headphones,Electronics,south,4,1241,4964
+ORD1916,2026-03-13,Meera Mehta,headphones,Electronics,south,4,1241,4964
+ORD2135,29/08/2026,Kavita Khan,Laptop,  Electronics ,,1,66910,66910
+ORD1609,2026-03-21,Aarav Sharma,Office Chair,Furniture,Central,1,12687,12687
+ORD1637,2026-04-03,RIYA DAS,Smart Watch,Electronics,  East ,5,3479,17395
+ORD1753,2026-02-28,  Aarav Kumar ,  Electric Kettle ,Home Appliances,Central,2,2176,4352
+ORD2144,2026-03-22,Shreya Parmar,  Water Bottle ,accessories,  Central ,2,498,996
+ORD1507,10/11/2026,Nikhil Reddy,WATER BOTTLE,Accessories,West,3,588,1764
+ORD1980,09/05/2026,  Kunal Mehta ,Laptop,Electronics,North,3,"₹66,457",199371
+ORD1065,16/05/2026,Shreya Iyer,office chair,Furniture,North,2,6224,12448
+ORD1715,11/09/2026,Komal Shah,Study Table,FURNITURE,West,1,5519,5519
+ORD1883,2026-04-02,Kunal Khan,Electric Kettle,HOME APPLIANCES,  East ,2,"₹1,914",3828
+ORD1846,2026-07-18,Rahul Kumar,Mixer Grinder,Home Appliances,  West ,1,4487,4487
+ORD2005,2026-02-24,  Simran Sharma ,T-Shirt,Clothing,Central,5,₹578,"₹2,890"
+ORD1540,2026-07-30,Rohan Patel,Smart Watch,Electronics,West,4,3199,12796
+ORD1653,13-02-2026,Nikhil Kumar,water bottle,Accessories,west,2,802,1604
+ORD2160,18/09/2026,  Aditya Patel ,T-Shirt,Clothing,North,3,1100,3300
+ORD2077,07/09/2026,Karan Patel,Jeans,Clothing,South,1,1850,1850
+ORD1712,2026-10-11,Rahul Shah,  Backpack ,Accessories,North,3,"₹2,359",7077
+ORD1141,2026-04-01,harsh iyer,  Smartphone ,electronics,West,2,17736,35472
+ORD1447,30-09-2026,Harsh Rathod,Smart Watch,Electronics,EAST,3,5850,17550
+ORD1043,2026-11-18,  Sneha Gupta ,Sofa,Furniture,  Central ,3,20490,61470
+ORD1234,2026-09-09,Priya Nair,BACKPACK,  Accessories ,NORTH,5,1969,9845
+ORD1822,2026-06-19,Priya Parmar,Smart Watch,  Electronics ,WEST,2,6404,"₹12,808"
+ORD1546,15-08-2026,Arjun Verma,Notebook,STATIONERY,South,1,218,218
+ORD1410,27-08-2026,Rohan Mistry,  Office Chair ,Furniture,Central,2,"₹13,623",27246
+ORD1728,03-01-2026,simran patel,pen set,Stationery,East,5,567,"₹2,835"
+ORD1660,2026-06-05,Arjun Nair,WATER BOTTLE,  Accessories ,East,1,958,958
+ORD1228,31/03/2026,Kavita Gupta,Pen Set,Stationery,South,5,264,"₹1,320"
+ORD2027,2026-01-21,Vikram Kumar,  Water Bottle ,Accessories,east,5,417,1985
+ORD1001,2026-05-06,karan singh,Smart Watch,Electronics,Central,3,"₹2,203",6509
+ORD1129,26/07/2026,  Priya Iyer ,Jeans,Clothing,north,3,2488,7464
+ORD1668,27-01-2026,Neha Shah,Jeans,Clothing,Central,3,,3813
+ORD1556,2026-11-27,Shreya Chaudhary,Notebook,Stationery,North,2,84,168
+ORD1282,07-10-2026,SHREYA SHAH,PEN SET,Stationery,South,5,536,2680
+ORD1417,11-06-2026,Isha Patel,Mixer Grinder,Home Appliances,North,3,5628,
+ORD1249,08/11/2026,Kavita Singh,pen set,Stationery,West,5,₹437,2185
+ORD1696,20-09-2026,Rahul Nair,Office Chair,Furniture,North,2,12221,24442
+ORD1164,2026-01-09,Riya Rathod,  Electric Kettle ,Home Appliances,West,4,"₹2,249",8996
+ORD1146,2026-09-02,Sanjay Parmar,T-Shirt,CLOTHING,east,2,723,1446
+ORD1396,2026-01-26,AARAV CHAUDHARY,Notebook,Stationery,North,4,218,₹872
+ORD2089,08-04-2026,aditya chaudhary,Backpack,Accessories,Central,2,1233,"₹2,466"
+ORD1347,10-01-2026,Simran Nair,Backpack,Accessories,Central,2,2301,4602
+ORD1914,21-02-2026,Anjali Parmar,Study Table,Furniture,south,1,10134,10134
+ORD1157,10/03/2026,Neha Joshi,Water Bottle,Accessories,  South ,5,869,"₹4,345"
+ORD2193,01/08/2026,Riya Das,Notebook,Stationery,East,5,229,1145
+ORD2050,29/08/2026,  Yash Mehta ,Study Table,furniture,South,3,"₹8,721",26163
+ORD1807,15/08/2026,Amit Joshi,notebook,Stationery,North,4,185,740
+ORD1156,2026-07-12,KUNAL RATHOD,Water Bottle,  Accessories ,West,3,451,1353
+ORD2082,2026-08-09,Rohan Joshi,T-Shirt,Clothing,Central,1,905,905
+ORD1662,05-07-2026,Kunal Solanki,  Office Chair ,  Furniture ,Central,2,10425,20850
+ORD1960,2026-09-03,Sanjay Rathod,Pen Set,stationery,EAST,4,475,1900
+ORD1993,2026-08-04,Pooja Das,laptop,Electronics,South,3,66352,199056
+ORD1860,19/03/2026,Simran Chaudhary,Pen Set,Stationery,  South ,4,571,2284
+ORD1921,21-02-2026,tanvi chaudhary,Pen Set,Stationery,South,1,192,192
+ORD1272,13-11-2026,Kavita Mistry,  Headphones ,electronics,Central,5,4242,21210
+ORD1631,05/06/2026,ADITYA MEHTA,NOTEBOOK,,Central,1,228,228
+ORD1705,09/01/2026,Yash Gupta,Pen Set,Stationery,Central,3,566,1698
+ORD1393,19/01/2026,Amit Mistry,  Office Chair ,Furniture,  North ,3,"₹8,360",25080
+ORD1814,2026-09-17,Amit Sharma,Electric Kettle,Home Appliances,  West ,5,1481,7405
+ORD1290,10/08/2026,Aarav Iyer,Backpack,Accessories,  North ,4,1722,6888
+ORD1439,2026-06-25,Yash Gupta,Mixer Grinder,Home Appliances,central,1,,5925
+ORD2124,2026-01-06,Kunal Sharma,  Notebook ,Stationery,North,1,₹87,87
+ORD2193,01/08/2026,Riya Das,Notebook,Stationery,East,5,229,1145
+ORD1931,10-10-2026,Vikram Khan,Mixer Grinder,Home Appliances,South,3,5894,17682
+ORD2194,06/07/2026,Tanvi Parmar,Notebook,Stationery,East,,230,920
+ORD1639,25/09/2026,shreya rathod,ELECTRIC KETTLE,home appliances,Central,3,2322,"₹6,966"
+ORD1749,03/07/2026,  Pooja Khan ,Mixer Grinder,  Home Appliances ,WEST,3,5065,15695
+ORD1976,2026-11-13,Karan Solanki,  Laptop ,ELECTRONICS,West,2,69133,138266
+ORD1363,17/03/2026,,T-SHIRT,Clothing,North,5,1470,7350
+ORD1387,14-04-2026,  Kavita Joshi ,Sofa,Furniture,North,3,18370,55110
+ORD1912,2026-06-01,Simran Nair,Smart Watch,ELECTRONICS,East,5,2984,14920
+ORD1112,22/01/2026,  Komal Gupta ,Sofa,furniture,Central,1,19435,19435
+ORD1572,19-06-2026,  Amit Shah ,  Sofa ,  Furniture ,west,2,25832,51664
+ORD1567,21-08-2026,Rahul Solanki,Smart Watch,Electronics,SOUTH,1,4781,"₹4,781"
+ORD1679,17/03/2026,  Karan Iyer ,Laptop,Electronics,west,1,73236,73236
+ORD1500,2026-01-11,KOMAL RATHOD,Backpack,ACCESSORIES,Central,2,1967,3934
+ORD1182,23-01-2026,Sneha Sharma,notebook,STATIONERY,EAST,3,97,291
+ORD1781,16/08/2026,Aarav Das,NOTEBOOK,  Stationery ,North,2,147,294
+ORD1847,2026-01-14,Yash Parmar,Electric Kettle,Home Appliances,South,5,2270,11350
+ORD1507,10/11/2026,Nikhil Reddy,WATER BOTTLE,Accessories,West,3,588,1764
+ORD2016,06-02-2026,Kavita Desai,SMART WATCH,  Electronics ,west,1,6055,6055
+ORD1438,2026-07-11,Sanjay Shah,  Mixer Grinder ,HOME APPLIANCES,East,4,3957,15828
+ORD1644,28-06-2026,manish gupta,Electric Kettle,HOME APPLIANCES,Central,5,1094,"₹5,470"
+ORD1116,08-11-2026,Tanvi Das,Study Table,  Furniture ,NORTH,2,4509,9018
+ORD1656,2026-02-25,Karan Kumar,Backpack,Accessories,East,1,1068,
+ORD1595,13/03/2026,harsh joshi,T-Shirt,Clothing,  South ,4,1229,"₹4,916"
+ORD1091,2026-07-01,Amit Patel,T-Shirt,Clothing,West,5,"₹1,011",5055
+ORD1265,2026-01-05,Isha Mehta,  Smart Watch ,Electronics,EAST,1,8972,8972
+ORD2046,05-05-2026,Varun Verma,  Electric Kettle ,Home Appliances,West,5,948,"₹4,740"
+ORD1498,27-01-2026,Aditya Mehta,notebook,  Stationery ,WEST,1,196,196
+ORD2040,2026-08-05,priya solanki,Jeans,clothing,North,1,"₹1,259",1259
+ORD1862,26-05-2026,Nisha Chaudhary,WATER BOTTLE,Accessories,SOUTH,1,724,724
+ORD1045,31/10/2026,Rahul Desai,Electric Kettle,Home Appliances,North,4,1851,7404
+ORD1274,2026-07-29,Arjun Parmar,Study Table,Furniture,  South ,1,12066,12066
+ORD1864,30/09/2026,NEHA IYER,Notebook,Stationery,  West ,5,208,1040
+ORD1489,2026-11-27,arjun parmar,Water Bottle,Accessories,South,3,572,1716
+ORD1593,23-02-2026,Kunal Reddy,  Smart Watch ,Electronics,West,1,5019,5019
+ORD1402,02/11/2026,  Rahul Rathod ,  Electric Kettle ,Home Appliances,North,5,1133,5665
+ORD1805,27/02/2026,Divya Das,Shoes,Clothing,East,2,1694,3388
+ORD1155,01-02-2026,Manish Mehta,Water Bottle,Accessories,West,3,606,
+ORD1968,2026-07-29,riya rathod,  Smart Watch ,Electronics,West,3,6359,19077
+ORD1574,11-01-2026,Karan Iyer,Study Table,FURNITURE,North,1,8288,8288
+ORD1988,21/11/2026,Tanvi Joshi,T-Shirt,Clothing,Central,3,1430,4290
+ORD1615,2026-08-09,Anjali Nair,Water Bottle,Accessories,SOUTH,3,969,2907
+ORD1758,16/10/2026,  Sanjay Kumar ,Office Chair,Furniture,East,3,10763,32289
+ORD1837,2026-05-16,Meera Nair,Shoes,CLOTHING,Central,4,2361,9444
+ORD1828,27-06-2026,Divya Shah,PEN SET,Stationery,  Central ,4,587,2348
+ORD2047,11/05/2026,NEHA JOSHI,Water Bottle,Accessories,,4,390,1560
+ORD1524,2026-09-28,Divya Solanki,  Electric Kettle ,Home Appliances,East,1,1373,1373
+ORD1162,25-11-2026,Meera Das,NOTEBOOK,Stationery,South,4,145,580
+ORD1965,2026-04-12,Divya Reddy,Office Chair,Furniture,West,3,11583,34749
+ORD1114,10/02/2026,shreya mehta,Jeans,Clothing,CENTRAL,4,1168,4672
+ORD1094,16/03/2026,Vikram Mehta,Office Chair,Furniture,Central,1,8870,8870
+ORD1877,2026-09-26,Nisha Shah,  Laptop ,Electronics,East,3,72524,217572
+ORD1723,22-02-2026,Arjun Parmar,Sofa,FURNITURE,  North ,1,35277,35277
+ORD2130,16-11-2026,Simran Mistry,Pen Set,stationery,South,1,552,₹552
+ORD1088,09/07/2026,Nisha Reddy,  Mixer Grinder ,  Home Appliances ,Central,1,5291,5291
+ORD2066,16/09/2026,Divya Iyer,Smart Watch,Electronics,West,3,7711,23133
+ORD1390,23/06/2026,Aditya Rathod,Office Chair,Furniture,south,1,9594,9594
+ORD1194,21/08/2026,Rahul Solanki,Jeans,Clothing,North,3,2421,7263
+ORD2126,13-02-2026,Harsh Kumar,Shoes,CLOTHING,,2,2367,4734
+ORD1096,09-02-2026,Simran Verma,Smartphone,  Electronics ,Central,2,24082,48164
+ORD1505,16-09-2026,  Amit Gupta ,SMARTPHONE,ELECTRONICS,West,2,12175,24350
+ORD1328,2026-07-30,Pooja Parmar,jeans,Clothing,South,1,1703,1703
+ORD1486,2026-06-27,ADITYA GUPTA,Electric Kettle,Home Appliances,Central,2,1773,3546
+ORD1429,2026-02-06,  Nisha Kumar ,Office Chair,FURNITURE,WEST,1,14491,14491
+ORD1048,19/06/2026,varun das,Pen Set,Stationery,East,5,367,1835
+ORD1748,13/04/2026,Kavita Verma,Office Chair,Furniture,EAST,3,11819,35457
+ORD1734,02-03-2026,Rohan Nair,Mixer Grinder,Home Appliances,  West ,2,5382,10764
+ORD1754,2026-09-05,Harsh Desai,SMART WATCH,ELECTRONICS,  Central ,4,4455,17820
+ORD1064,06-03-2026,Manish Reddy,Office Chair,Furniture,North,1,13114,13114
+ORD1827,23-05-2026,KARAN KHAN,Sofa,Furniture,CENTRAL,3,23443,70329
+ORD1553,12/10/2026,PRIYA SHARMA,  T-Shirt ,Clothing,west,4,1049,4196
+ORD1012,07/11/2026,Vikram Rathod,Study Table,Furniture,south,3,8341,25023
+ORD1449,09/03/2026,  Pooja Khan ,Water Bottle,,West,5,997,"₹4,985"
+ORD1383,24/10/2026,Komal Patel,Study Table,Furniture,  North ,3,11459,34377
+ORD1520,07/09/2026,Shreya Parmar,  Backpack ,ACCESSORIES,EAST,5,2146,10730
+ORD1900,2026-09-18,  Sanjay Sharma ,Pen Set,stationery,  North ,3,394,1182
+ORD1783,2026-01-20,  Isha Mistry ,Smartphone,electronics,west,1,19624,"₹19,624"
+ORD2108,12-10-2026,Manish Mistry,Shoes,Clothing,South,2,2331,4562
+ORD1724,21/05/2026,Sneha Singh,electric kettle,Home Appliances,West,1,1920,1920
+ORD2053,2026-01-22,Amit Kumar,T-Shirt,Clothing,North,5,664,3320
+ORD1365,2026-07-04,  Aarav Gupta ,headphones,Electronics,West,3,2590,7770
+ORD1463,22/11/2026,Priya Gupta,JEANS,  Clothing ,East,4,1738,6952
+ORD1801,19-11-2026,Nikhil Verma,Notebook,STATIONERY,East,4,150,₹600
+ORD1165,2026-09-26,Neha Shah,Study Table,Furniture,Central,1,5752,5752
+ORD1885,22/03/2026,Nikhil Chaudhary,Study Table,Furniture,central,3,6586,19758
+ORD1548,2026-08-16,Tanvi Rathod,T-Shirt,CLOTHING,  Central ,5,1348,6740
+ORD1312,28/04/2026,Tanvi Mehta,Office Chair,Furniture,NORTH,3,6950,20850
+ORD2059,2026-09-18,Aditya Mistry,Jeans,clothing,  East ,1,"₹1,121",1121
+ORD1995,18/11/2026,Aditya Reddy,Backpack,Accessories,  West ,1,1925,1925
+ORD1560,07-03-2026,Rohan Kumar,study table,Furniture,  East ,3,5069,15207
+ORD1073,23-07-2026,Pooja Verma,Headphones,Electronics,West,2,"₹1,575",3150
+ORD1973,2026-10-10,Karan Parmar,Mixer Grinder,  Home Appliances ,North,3,3156,"₹9,468"
+ORD2184,22/10/2026,Tanvi Iyer,Office Chair,Furniture,SOUTH,3,13726,41178
+ORD1678,04-06-2026,Harsh Gupta,study table,Furniture,East,1,10966,10966
+ORD2034,12-11-2026,rohan joshi,Notebook,Stationery,east,5,216,1080
+ORD2143,27-09-2026,Kunal Solanki,Headphones,  Electronics ,EAST,1,4310,4310
+ORD1641,15-03-2026,Vikram Verma,Jeans,Clothing,East,4,2384,9536
+ORD1516,2026-08-12,Komal Chaudhary,Headphones,electronics,  East ,4,2189,8756
+ORD1551,16/09/2026,  Sneha Joshi ,T-Shirt,Clothing,  North ,5,1003,5015
+ORD1023,05/08/2026,Priya Sharma,Smartphone,Electronics,  East ,3,15024,45072
+ORD1456,03/10/2026,Isha Verma,  Sofa ,Furniture,Central,1,18738,18738
+ORD1731,08/02/2026,Priya Shah,Sofa,Furniture,North,1,40772,40772
+ORD1115,22-01-2026,Simran Nair,  Mixer Grinder ,Home Appliances,Central,2,5378,10756
+ORD1151,02-04-2026,Amit Mistry,Office Chair,Furniture,South,1,10696,10596
+ORD1460,27/10/2026,meera rathod,Electric Kettle,Home Appliances,WEST,3,985,2955
+ORD1599,2026-11-17,  Shreya Shah ,Notebook,  Stationery ,Central,5,162,810
+ORD1517,2026-09-20,nikhil khan,headphones,  Electronics ,West,1,"₹4,756",4756
+ORD1769,2026-01-22,Priya Chaudhary,Office Chair,furniture,Central,3,9431,28293
+ORD1526,19/07/2026,harsh nair,Mixer Grinder,Home Appliances,WEST,3,3573,10719
+ORD1586,08-11-2026,SIMRAN IYER,  Notebook ,Stationery,West,5,225,1125
+ORD1630,31/08/2026,Kunal Iyer,Backpack,Accessories,  West ,4,"₹1,490",5960
+ORD1719,2026-03-30,ISHA JOSHI,BACKPACK,Accessories,West,3,1194,3582
+ORD1701,2026-05-13,harsh patel,WATER BOTTLE,Accessories,North,2,836,1672
+ORD1960,2026-09-03,Sanjay Rathod,Pen Set,stationery,EAST,4,475,1900
+ORD1241,20-10-2026,Meera Patel,  Backpack ,Accessories,South,4,2140,8560
+ORD2155,21/03/2026,Aditya Singh,Laptop,electronics,West,2,63281,126562
+ORD1559,2026-11-07,AARAV SHAH,SMARTPHONE,Electronics,West,2,21199,42398
+ORD1098,25-09-2026,Anjali Nair,  Mixer Grinder ,Home Appliances,East,3,6098,18294
+ORD2157,28-07-2026,Sneha Kumar,SHOES,Clothing,Central,,1311,3933
+ORD1643,26/04/2026,Aarav Singh,NOTEBOOK,Stationery,West,2,149,298
+ORD1741,2026-09-05,Arjun Mistry,Notebook,  Stationery ,North,5,212,1060
+ORD1646,03-08-2026,sanjay mehta,T-Shirt,Clothing,West,5,1193,5965
+ORD1029,2026-08-12,Nikhil Rathod,sofa,Furniture,South,1,26346,"₹26,346"
+ORD1676,2026-07-17,Pooja Gupta,Laptop,Electronics,South,2,52427,104854
+ORD1682,01/05/2026,  Aarav Shah ,T-Shirt,Clothing,North,1,1218,1218
+ORD1756,2026-08-06,  Aarav Gupta ,Smart Watch,Electronics,West,2,5799,11598
+ORD1163,08-02-2026,PRIYA SHARMA,SMARTPHONE,Electronics,  West ,1,29168,29168
+ORD1057,27/10/2026,  Aditya Chaudhary ,MIXER GRINDER,Home Appliances,North,2,4777,9554
+ORD1793,04-05-2026,Kavita Singh,Backpack,  Accessories ,East,5,2226,11130
+ORD1202,07-11-2026,vikram iyer,Shoes,clothing,East,5,2140,10700
+ORD1109,11/11/2026,Neha Solanki,Shoes,Clothing,,1,3057,3057
+ORD1176,16/06/2026,Arjun Iyer,Electric Kettle,Home Appliances,East,2,2078,4156
+ORD1554,29-06-2026,  Vikram Solanki ,  Jeans ,Clothing,Central,4,2391,9564
+ORD1472,05/03/2026,Sneha Mistry,  Smart Watch ,Electronics,South,2,8236,16472
+ORD1772,2026-05-08,Rohan Patel,Smartphone,Electronics,SOUTH,3,12488,37464
+ORD2081,03-06-2026,  Simran Patel ,t-shirt,clothing,South,3,959,2877
+ORD1670,15-07-2026,ARJUN PARMAR,Smart Watch,Electronics,Central,3,7918,
+ORD2056,13-03-2026,Tanvi Gupta,Office Chair,Furniture,West,3,12370,"₹37,110"
+ORD1027,2026-04-25,isha shah,Pen Set,Stationery,West,2,306,612
+ORD1143,01-06-2026,Isha Shah,Study Table,Furniture,  South ,3,4229,12687
+ORD1677,2026-07-02,  Shreya Reddy ,T-SHIRT,Clothing,North,3,603,1809
+ORD1442,2026-07-28,karan nair,Laptop,Electronics,East,3,67713,203639
+ORD2200,2026-01-05,Nikhil Desai,  Smartphone ,ELECTRONICS,West,3,24358,73074
+ORD1271,2026-08-18,  Simran Chaudhary ,Mixer Grinder,  Home Appliances ,West,3,6137,18411
+ORD1729,12-03-2026,Sanjay Singh,Backpack,Accessories,South,2,1351,2702
+ORD1069,24/11/2026,Varun Joshi,pen set,Stationery,West,3,450,1350
+ORD2051,11/10/2026,Nisha Mehta,SMART WATCH,electronics,South,2,8381,16762
+ORD1457,2026-07-10,KAVITA NAIR,Water Bottle,Accessories,East,4,677,2708
+ORD1824,28-10-2026,Kunal Iyer,Smart Watch,Electronics,East,5,3036,15180
+ORD1938,03/03/2026,Rohan Singh,Study Table,FURNITURE,West,4,4482,17928
+ORD2125,28/11/2026,Priya Parmar,Smart Watch,Electronics,north,3,5595,16785
+ORD1597,07/06/2026,priya parmar,Smart Watch,ELECTRONICS,  North ,3,"₹5,198",15594
+ORD1297,15-05-2026,Yash Verma,Office Chair,Furniture,NORTH,1,13823,13823
+ORD1610,06/02/2026,Yash Patel,shoes,Clothing,North,5,3924,19620
+ORD1606,01-05-2026,ROHAN KHAN,study table,furniture,West,1,12991,12991
+ORD1686,2026-09-15,Aarav Iyer,Smartphone,Electronics,West,1,31797,31797
+ORD1528,2026-08-09,Shreya Desai,Smartphone,Electronics,North,2,14086,28172
+ORD1706,2026-02-28,Sanjay Khan,Water Bottle,Accessories,East,3,834,2502
+ORD1268,2026-08-14,Rohan Joshi,Electric Kettle,home appliances,East,4,"₹1,130",4520
+ORD1216,26/03/2026,Sanjay Reddy,Smart Watch,Electronics,  West ,1,3272,3272
+ORD1188,01-08-2026,harsh das,  Electric Kettle ,home appliances,west,4,1736,6944
+ORD1895,2026-08-10,Amit Solanki,NOTEBOOK,Stationery,East,5,₹196,880
+ORD1331,2026-01-12,NISHA DESAI,  Water Bottle ,  Accessories ,East,2,470,940
+ORD1179,27-03-2026,,T-Shirt,Clothing,  Central ,3,1172,3516
+ORD1239,18-07-2026,  Amit Rathod ,Notebook,Stationery,East,1,97,97
+ORD1255,20-06-2026,ANJALI REDDY,Study Table,Furniture,North,2,"₹5,323",10646
+ORD1878,17-08-2026,Nikhil Desai,headphones,Electronics,South,1,4973,4973
+ORD2049,12/08/2026,Simran Mehta,Office Chair,Furniture,South,1,9802,9802
+ORD1492,25-10-2026,Arjun Chaudhary,Smart Watch,Electronics,North,3,6274,18822
+ORD2013,04-10-2026,Harsh Mehta,  Office Chair ,Furniture,  Central ,2,14809,29618
+ORD1051,25/07/2026,  Rohan Solanki ,electric kettle,Home Appliances,North,1,1132,1132
+ORD1294,04/02/2026,Sneha Shah,  Mixer Grinder ,Home Appliances,Central,3,3098,9294
+ORD1497,09/09/2026,Nisha Khan,Smartphone,Electronics,East,1,20979,20979
+ORD1222,10/01/2026,Tanvi Nair,T-Shirt,CLOTHING,west,5,1144,5720
+ORD1893,17-06-2026,  Meera Gupta ,Water Bottle,  Accessories ,CENTRAL,5,331,"₹1,655"
+ORD1102,2026-11-13,Shreya Iyer,SMARTPHONE,Electronics,South,2,33690,67380
+ORD1799,14/01/2026,Vikram Gupta,Sofa,Furniture,Central,2,18218,36436
+ORD1421,08-02-2026,sanjay joshi,Jeans,clothing,  West ,4,1602,6408
+ORD1959,2026-02-07,Aditya Chaudhary,Smartphone,Electronics,Central,3,30469,91407
+ORD1300,2026-09-07,Rohan Joshi,Pen Set,Stationery,East,2,170,340
+ORD1768,07-02-2026,Yash Parmar,Smartphone,Electronics,North,2,19720,"₹39,440"
+ORD2070,2026-02-14,  Anjali Gupta ,  Pen Set ,Stationery,East,5,₹491,2455
+ORD2133,08/03/2026,  Nisha Mistry ,Laptop,Electronics,west,2,52953,
+ORD1392,13/01/2026,Yash Mistry,Headphones,ELECTRONICS,South,5,2816,14080
+ORD1876,2026-06-25,  Kavita Shah ,BACKPACK,Accessories,South,1,828,828
+ORD2152,12-07-2026,,Water Bottle,  Accessories ,Central,5,938,4690
+ORD2055,01-03-2026,YASH KHAN,  Pen Set ,Stationery,West,3,581,1743
+ORD1450,25-06-2026,Aditya Reddy,notebook,STATIONERY,West,5,185,925
+ORD1605,24/09/2026,  Anjali Das ,T-Shirt,Clothing,NORTH,4,"₹1,121",4484
+ORD1992,10-04-2026,Tanvi Mistry,smart watch,ELECTRONICS,east,1,4420,4420
+ORD1911,22-08-2026,  Sneha Reddy ,Electric Kettle,  Home Appliances ,Central,5,2480,12400
+ORD2191,22/08/2026,Shreya Mistry,Smartphone,Electronics,  North ,1,23595,23595
+ORD1664,03-08-2026,Varun Joshi,Smartphone,  Electronics ,Central,1,16188,16188
+ORD1230,2026-05-16,Neha Verma,Notebook,STATIONERY,East,1,194,294
+ORD2020,21/08/2026,Nisha Reddy,T-Shirt,Clothing,South,1,1240,1240
+ORD2028,2026-06-13,  Simran Chaudhary ,Laptop,Electronics,South,1,54939,54939
+ORD1542,22/08/2026,Priya Mehta,SMART WATCH,Electronics,  Central ,1,7688,7688
+ORD2195,2026-01-04,priya kumar,Notebook,STATIONERY,East,2,86,172
+ORD2010,29-04-2026,Simran Patel,WATER BOTTLE,,East,4,871,3484
+ORD1405,10-11-2026,  Amit Kumar ,Headphones,Electronics,  East ,1,"₹3,385",3385
+ORD1918,2026-06-02,Riya Parmar,Electric Kettle,Home Appliances,  West ,4,1374,5496
+ORD1613,2026-08-05,Harsh Khan,Headphones,Electronics,East,2,3122,6244
+ORD1663,2026-04-08,Varun Das,Smart Watch,ELECTRONICS,North,5,"₹2,335",11675
+ORD1305,2026-11-23,Yash Gupta,BACKPACK,Accessories,NORTH,5,2026,10130
+ORD1870,21/01/2026,amit mistry,Smartphone,Electronics,  West ,2,21599,43198
+ORD1856,2026-01-12,NISHA JOSHI,shoes,,North,4,3029,12116
+ORD1514,19/02/2026,Nikhil Shah,  Office Chair ,Furniture,West,3,10881,32643
+ORD1624,25-04-2026,Kunal Parmar,Electric Kettle,Home Appliances,North,3,1084,3252
+ORD1626,2026-06-09,Manish Rathod,Backpack,Accessories,South,1,1980,1980
+ORD1262,2026-11-08,KUNAL JOSHI,Smart Watch,Electronics,Central,1,6076,6076
+ORD1962,18/07/2026,pooja reddy,Mixer Grinder,Home Appliances,East,2,6204,12408
+ORD1177,30-05-2026,ROHAN KHAN,Mixer Grinder,Home Appliances,West,4,4216,16864
+ORD1804,05-09-2026,Isha Mehta,T-Shirt,Clothing,,3,1152,3456
+ORD2052,2026-03-27,Meera Kumar,Smartphone,Electronics,South,1,24904,24904
+ORD1068,2026-03-15,Sanjay Joshi,T-Shirt,CLOTHING,West,5,1008,"₹5,040"
+ORD2168,2026-04-08,Sanjay Verma,Pen Set,Stationery,CENTRAL,1,342,342
+ORD1684,24-02-2026,Manish Verma,  Water Bottle ,  Accessories ,West,1,679,679
+ORD2045,04-11-2026,Isha Iyer,pen set,stationery,south,1,223,223
+ORD2171,14-05-2026,Komal Khan,Smart Watch,Electronics,South,1,7145,7145
+ORD1004,2026-05-29,SIMRAN DESAI,Headphones,Electronics,North,2,1186,2372
+ORD2115,19-02-2026,  Manish Sharma ,MIXER GRINDER,Home Appliances,EAST,1,3844,3844
+ORD1277,2026-03-10,Divya Parmar,Notebook,Stationery,CENTRAL,4,155,620
+ORD2198,18-03-2026,Aarav Kumar,mixer grinder,Home Appliances,  East ,4,4896,19584
+ORD1647,06/06/2026,  Kunal Reddy ,T-Shirt,  Clothing ,north,1,811,₹811
+ORD1725,2026-05-26,Harsh Iyer,  Laptop ,  Electronics ,North,2,74872,149744
+ORD2064,2026-09-27,isha solanki,Notebook,Stationery,central,3,241,723
+ORD1776,2026-06-03,Priya Joshi,jeans,Clothing,Central,4,2203,"₹8,812"
+ORD2057,2026-08-01,Neha Kumar,Sofa,Furniture,North,1,33181,"₹33,181"
+ORD1733,23-10-2026,Sneha Kumar,WATER BOTTLE,  Accessories ,West,3,467,1401
+ORD1841,2026-10-07,Kunal Sharma,Shoes,Clothing,west,4,1965,7860
+ORD2038,07/04/2026,Komal Chaudhary,Backpack,accessories,West,1,805,805
+ORD1566,2026-07-25,Shreya Khan,Smartphone,Electronics,South,2,21663,43326
+ORD1787,17-01-2026,Nisha Kumar,Sofa,Furniture,West,3,30413,91239
+ORD1557,16-08-2026,Sneha Nair,Headphones,  Electronics ,West,1,3205,3205
+ORD2170,13-09-2026,,Office Chair,Furniture,South,3,"₹12,588",37764
+ORD1972,08/09/2026,Yash Mehta,Jeans,clothing,North,1,2064,2064
+ORD1269,2026-11-13,Divya Desai,Notebook,Stationery,  West ,5,212,1060
+ORD1671,2026-07-08,YASH CHAUDHARY,Mixer Grinder,Home Appliances,NORTH,4,4397,17588
+ORD1767,17/01/2026,Divya Joshi,Jeans,Clothing,South,1,2336,2336
+ORD1021,13-08-2026,Varun Gupta,Pen Set,Stationery,  Central ,2,295,590
+ORD1039,26/03/2026,Komal Kumar,  Backpack ,Accessories,Central,4,1487,5948
+ORD1259,25-04-2026,Karan Shah,  Backpack ,Accessories,north,2,838,1676
+ORD1128,26/10/2026,Priya Patel,Mixer Grinder,Home Appliances,East,2,4471,8942
+ORD1479,12/07/2026,Sanjay Patel,BACKPACK,Accessories,north,3,1720,5160
+ORD1683,15-03-2026,  Komal Khan ,Office Chair,FURNITURE,South,2,9827,19654
+ORD1498,27-01-2026,Aditya Mehta,notebook,  Stationery ,WEST,1,196,196
+ORD1603,13/09/2026,Vikram Kumar,Smartphone,Electronics,West,2,16507,"₹33,014"
+ORD1924,2026-04-03,Aditya Reddy,laptop,Electronics,North,3,52079,156337
+ORD1052,14/07/2026,Komal Das,T-Shirt,Clothing,East,5,1293,6465
+ORD1120,02/05/2026,AARAV NAIR,Sofa,  Furniture ,Central,1,43954,43954
+ORD2177,20/01/2026,Tanvi Patel,Laptop,Electronics,central,1,50188,50188
+ORD1070,2026-05-21,Manish Patel,shoes,Clothing,CENTRAL,4,1388,5552
+ORD1774,27/09/2026,Rahul Rathod,Shoes,  Clothing ,Central,2,3976,7952
+ORD1935,2026-07-01,Nisha Joshi,Office Chair,Furniture,Central,3,6043,18629
+ORD1604,24/09/2026,ADITYA GUPTA,  Jeans ,Clothing,North,1,1649,1649
+ORD1642,11/08/2026,Aarav Parmar,  Water Bottle ,Accessories,South,3,₹456,1368
+ORD1339,04/08/2026,Tanvi Chaudhary,Electric Kettle,  Home Appliances ,East,3,1343,4029
+ORD1319,11/06/2026,  Pooja Mistry ,T-Shirt,Clothing,  Central ,2,"₹1,192",2384
+ORD1997,2026-10-07,NIKHIL KHAN,HEADPHONES,Electronics,West,4,3016,12064
+ORD1436,27-01-2026,Anjali Mehta,Mixer Grinder,Home Appliances,NORTH,1,2853,2853
+ORD2172,2026-05-05,Simran Mistry,T-Shirt,Clothing,South,5,1394,6970
+ORD1904,2026-01-15,  Rahul Sharma ,Jeans,Clothing,West,3,"₹2,272",6816
+ORD1273,2026-08-20,sneha desai,Electric Kettle,Home Appliances,  North ,3,2366,7098
+ORD1059,23/09/2026,Shreya Chaudhary,Water Bottle,Accessories,WEST,2,354,708
+ORD1033,22/08/2026,YASH SOLANKI,Electric Kettle,Home Appliances,South,1,2150,2150
+ORD1020,2026-02-07,sanjay parmar,Shoes,Clothing,Central,3,3171,"₹9,513"
+ORD1487,06-04-2026,Meera Shah,Study Table,Furniture,West,5,4303,21515
+ORD1875,21-03-2026,Simran Mistry,Study Table,Furniture,East,3,9638,
+ORD2109,2026-04-06,Nisha Gupta,Laptop,Electronics,West,1,60762,60762
+ORD1142,25-11-2026,  Nikhil Chaudhary ,NOTEBOOK,Stationery,south,4,152,608
+ORD1851,31-08-2026,Rahul Rathod,Mixer Grinder,  Home Appliances ,  East ,2,6611,13222
+ORD1247,05/01/2026,Komal Kumar,laptop,Electronics,South,3,73332,"₹219,996"
+ORD1538,21-10-2026,Aarav Das,Smart Watch,Electronics,East,2,5675,11350
+ORD2153,24/10/2026,Aditya Solanki,Office Chair,Furniture,South,2,13768,27536
+ORD1600,2026-08-23,rohan joshi,Laptop,Electronics,  Central ,1,57752,"₹57,752"
+ORD1362,15-08-2026,KARAN DAS,Study Table,  Furniture ,North,3,9728,29184
+ORD1081,07-08-2026,  Sneha Chaudhary ,smartphone,Electronics,West,2,"₹27,695","₹55,390"
+ORD1153,2026-02-04,Shreya Patel,Laptop,electronics,WEST,1,52886,52886
+ORD1902,2026-03-21,Varun Chaudhary,Laptop,Electronics,NORTH,3,"₹49,192",147576
+ORD2148,2026-10-09,Divya Solanki,Smartphone,Electronics,North,3,26083,78249
+ORD1404,23/10/2026,Vikram Shah,Shoes,Clothing,East,5,2896,14480
+ORD1448,2026-07-20,KAVITA VERMA,MIXER GRINDER,Home Appliances,  North ,1,3214,3214
+ORD1859,28-05-2026,Varun Parmar,T-Shirt,  Clothing ,West,5,564,2820
+ORD1261,21-02-2026,  Nikhil Joshi ,Laptop,  Electronics ,  Central ,2,54866,109732
+ORD1451,05/09/2026,Kavita Patel,Study Table,furniture,South,1,8258,8258
+ORD2022,02-03-2026,nikhil chaudhary,Smartphone,  Electronics ,SOUTH,3,20296,60888
+ORD1843,25-03-2026,Anjali Gupta,Backpack,ACCESSORIES,Central,1,2013,2013
+ORD1161,09/01/2026,riya solanki,T-Shirt,clothing,Central,2,1258,2516
+ORD1413,06-03-2026,  Rohan Joshi ,  Shoes ,CLOTHING,East,1,3284,3284
+ORD1622,04-06-2026,Riya Das,office chair,FURNITURE,South,1,13157,13157
+ORD2127,22/01/2026,  Amit Chaudhary ,Shoes,Clothing,North,5,3352,16760
+ORD1796,26-09-2026,NIKHIL KHAN,Smartphone,Electronics,East,3,30485,91455
+ORD1894,09-11-2026,Vikram Verma,HEADPHONES,Electronics,WEST,4,3349,13396
+ORD1823,06/06/2026,Shreya Iyer,  Shoes ,CLOTHING,EAST,5,3044,15220
+ORD1688,25/11/2026,harsh iyer,  Mixer Grinder ,Home Appliances,South,2,"₹6,409",12818
+ORD1204,2026-01-21,Tanvi Iyer,Laptop,Electronics,Central,1,53591,53591
+ORD1342,23/11/2026,Vikram Nair,Smart Watch,ELECTRONICS,north,4,4074,
+ORD1006,11/06/2026,ARJUN VERMA,T-Shirt,Clothing,South,1,1340,1340
+ORD1575,2026-03-15,Tanvi Shah,Water Bottle,Accessories,South,1,365,365
+ORD2069,2026-09-10,Komal Kumar,Office Chair,Furniture,North,2,"₹13,852",27704
+ORD1210,08/05/2026,Komal Reddy,  Water Bottle ,accessories,,3,528,1584
+ORD1031,18/04/2026,TANVI SOLANKI,Laptop,Electronics,Central,2,54957,109914
+ORD1509,27-02-2026,Simran Kumar,Electric Kettle,Home Appliances,North,4,1836,7344
+ORD2058,10/10/2026,PRIYA CHAUDHARY,Pen Set,STATIONERY,North,5,570,2850
+ORD1611,30-01-2026,Amit Khan,Electric Kettle,Home Appliances,South,3,2199,"₹6,597"
+ORD2105,2026-08-07,Meera Mistry,Shoes,clothing,North,2,2443,4886
+ORD1937,03-07-2026,SNEHA VERMA,Laptop,Electronics,Central,,"₹64,975",64975
+ORD1437,2026-06-16,Sneha Desai,Notebook,Stationery,WEST,1,138,138
+ORD1458,06-08-2026,yash khan,Mixer Grinder,Home Appliances,South,2,4863,9726
+ORD1364,10/01/2026,Manish Mistry,electric kettle,Home Appliances,North,2,2174,"₹4,348"
+ORD1693,23/06/2026,pooja parmar,Notebook,Stationery,West,2,₹194,388
+ORD1541,13-09-2026,Divya Das,Backpack,Accessories,West,5,1339,6695
+ORD1881,2026-11-26,manish parmar,Water Bottle,Accessories,West,4,413,1652
+ORD1545,22/11/2026,,Office Chair,Furniture,West,3,7268,21804
+ORD1358,06-01-2026,KUNAL IYER,T-Shirt,clothing,  North ,5,1264,"₹6,320"
+ORD1187,2026-05-28,Anjali Reddy,STUDY TABLE,Furniture,West,2,6732,13464
+ORD1446,18-04-2026,kunal desai,  Electric Kettle ,Home Appliances,East,5,2409,12045
+ORD1579,2026-02-13,Kunal Verma,Pen Set,Stationery,East,5,280,1400
+ORD2119,01-11-2026,Isha Solanki,notebook,stationery,SOUTH,2,195,390
+ORD1026,20/06/2026,  Tanvi Desai ,Water Bottle,ACCESSORIES,East,2,324,648
+ORD1202,07-11-2026,vikram iyer,Shoes,clothing,East,5,2140,10700
+ORD1721,31-05-2026,Harsh Mistry,JEANS,clothing,EAST,4,2200,8800
+ORD2189,16/06/2026,SANJAY SINGH,Backpack,ACCESSORIES,East,1,1428,1428
+ORD1180,23-09-2026,Manish Solanki,Jeans,Clothing,  South ,5,1453,7265
+ORD1411,25-06-2026,Kunal Sharma,Shoes,Clothing,west,1,3810,3810
+ORD1821,26-09-2026,Harsh Chaudhary,  Notebook ,Stationery,NORTH,2,114,228
+ORD1205,2026-06-08,Nikhil Shah,Office Chair,  Furniture ,South,1,9545,9545
+ORD2116,2026-08-19,Shreya Kumar,Shoes,clothing,North,1,3186,3186
+ORD1504,05-08-2026,shreya joshi,Sofa,Furniture,North,2,"₹41,374","₹82,748"
+ORD1994,21/08/2026,Anjali Solanki,Sofa,FURNITURE,South,3,41143,"₹123,429"
+ORD1058,19/01/2026,Rohan Reddy,Backpack,Accessories,East,5,2465,12325
+ORD1370,16-03-2026,Aarav Reddy,Smart Watch,Electronics,WEST,3,3507,10521
+ORD1295,18-06-2026,Isha Gupta,NOTEBOOK,stationery,Central,4,204,
+ORD1892,2026-01-12,Sneha Khan,Jeans,Clothing,  West ,5,1521,7605
+ORD1833,02-08-2026,isha patel,LAPTOP,  Electronics ,North,2,66774,133548
+ORD1049,05/09/2026,nisha solanki,Sofa,furniture,Central,3,25090,75270
+ORD1082,29/09/2026,Sanjay Mistry,Notebook,Stationery,Central,5,177,885
+ORD2068,01/05/2026,Neha Parmar,  Sofa ,  Furniture ,South,2,31281,62562
+ORD1235,01/03/2026,Tanvi Iyer,SHOES,Clothing,West,4,1634,6536
+ORD1730,08/09/2026,Rahul Chaudhary,T-Shirt,clothing,South,4,"₹1,090",4360
+ORD1474,23/02/2026,Sanjay Mistry,Laptop,Electronics,NORTH,2,67090,134180
+ORD2085,2026-07-05,  Kunal Gupta ,WATER BOTTLE,ACCESSORIES,East,2,507,1014
+ORD2076,2026-08-19,Harsh Reddy,BACKPACK,Accessories,WEST,3,2404,7212
+ORD1105,05/03/2026,  Rohan Mehta ,Smart Watch,Electronics,East,3,7826,23478
+ORD1464,19-05-2026,VARUN NAIR,notebook,Stationery,North,3,160,480
+ORD1419,20-02-2026,  Sneha Das ,  Headphones ,Electronics,East,4,1047,4188
+ORD1986,2026-03-14,NIKHIL CHAUDHARY,Electric Kettle,Home Appliances,South,3,2143,"₹6,429"
+ORD1521,2026-01-14,MEERA KUMAR,laptop,Electronics,South,1,67807,67807
+ORD1201,2026-03-13,Arjun Verma,Pen Set,Stationery,South,3,369,1107
+ORD1087,2026-01-04,Simran Kumar,  Shoes ,Clothing,Central,3,2690,"₹8,070"
+ORD1475,13-04-2026,Simran Iyer,Pen Set,Stationery,North,3,251,753
+ORD1063,07-04-2026,Neha Solanki,Backpack,Accessories,West,3,1731,5193
+ORD1722,2026-06-10,Aarav Reddy,pen set,  Stationery ,north,2,340,680
+ORD1351,2026-09-23,Sneha Desai,Headphones,Electronics,Central,2,,9736
+ORD2078,11/11/2026,RAHUL SHARMA,Pen Set,Stationery,North,3,514,1542
+ORD1738,2026-02-05,Anjali Reddy,T-SHIRT,clothing,  West ,3,673,"₹2,019"
+ORD1890,2026-03-19,Manish Gupta,Headphones,electronics,Central,4,2328,"₹9,312"
+ORD1032,21-09-2026,aditya parmar,Study Table,FURNITURE,  East ,2,"₹5,388",10776
+ORD1607,10/02/2026,Amit Iyer,SOFA,Furniture,South,2,26908,53816
+ORD1152,07/05/2026,  Pooja Kumar ,Backpack,Accessories,East,2,2485,4970
+ORD2165,17-10-2026,Komal Parmar,Backpack,  Accessories ,NORTH,2,896,1792
+ORD1459,29-07-2026,Komal Joshi,BACKPACK,Accessories,west,1,980,980
+ORD1376,31-05-2026,  Komal Patel ,Mixer Grinder,HOME APPLIANCES,Central,4,3862,15448
+ORD1687,17-02-2026,Amit Kumar,Water Bottle,Accessories,  South ,3,459,"₹1,377"
+ORD1745,2026-01-21,Kavita Solanki,  Shoes ,clothing,North,4,"₹1,362",
+ORD1832,10-04-2026,Shreya Sharma,Smart Watch,Electronics,East,2,6456,12912
+ORD1239,18-07-2026,  Amit Rathod ,Notebook,Stationery,East,1,97,97
+ORD1530,27-03-2026,Sneha Shah,Smartphone,  Electronics ,East,1,28623,28623
+ORD1014,20-04-2026,KARAN SOLANKI,  Jeans ,Clothing,Central,4,2369,9476
+ORD1558,24-04-2026,Aarav Joshi,sofa,Furniture,East,1,32567,32567
+ORD1044,2026-09-08,Divya Nair,notebook,Stationery,West,4,83,332
+ORD1529,23-02-2026,Priya Das,Office Chair,Furniture,  West ,3,13443,40329
+ORD1434,28/06/2026,Aarav Rathod,Headphones,Electronics,South,3,3567,10701
+ORD1166,2026-11-29,Rohan Iyer,  T-Shirt ,Clothing,West,1,806,806
+ORD1501,2026-03-18,Pooja Mehta,Water Bottle,Accessories,  Central ,3,913,
+ORD1093,24/04/2026,Kunal Mehta,Backpack,Accessories,North,3,1434,4302
+ORD1966,2026-02-03,Aarav Sharma,Smartphone,Electronics,north,1,34157,"₹34,157"
+ORD1782,2026-06-10,SANJAY MEHTA,Jeans,CLOTHING,East,5,2248,11240
+ORD1283,2026-05-16,  Anjali Solanki ,Water Bottle,Accessories,East,5,₹584,2920
+ORD1409,18/05/2026,Komal Rathod,  T-Shirt ,Clothing,Central,5,1228,6140
+ORD1461,09-09-2026,  Aditya Desai ,Shoes,Clothing,North,2,3007,6014
+ORD1103,09/11/2026,Kunal Das,T-Shirt,Clothing,South,4,1491,5964
+ORD2164,13-03-2026,  Amit Khan ,Study Table,Furniture,South,4,4952,19808
+ORD2192,21-09-2026,Riya Nair,Pen Set,Stationery,  West ,2,216,432
+ORD1423,24/02/2026,Varun Joshi,  Sofa ,Furniture,North,3,"₹38,118","₹114,354"
+ORD1812,2026-08-01,Aarav Rathod,Headphones,Electronics,Central,5,1301,"₹6,505"
+ORD2039,01/09/2026,Amit Reddy,  Electric Kettle ,  Home Appliances ,  North ,1,2118,2118
+ORD1934,13/08/2026,,  Smartphone ,Electronics,North,3,27081,81243
+ORD1826,2026-09-14,neha rathod,Electric Kettle,Home Appliances,West,3,1568,4704
+ORD1306,27-03-2026,ISHA REDDY,  Study Table ,Furniture,West,2,12368,"₹24,736"
+ORD2131,13-05-2026,Anjali Rathod,Laptop,Electronics,  West ,3,53572,160716
+ORD1040,14/07/2026,Vikram Das,Study Table,Furniture,East,3,4822,14466
+ORD2132,2026-02-03,Varun Iyer,Jeans,clothing,central,2,1495,2990
+ORD1527,2026-09-09,  Tanvi Khan ,Sofa,Furniture,WEST,3,23122,69366
+ORD1803,15-02-2026,Simran Shah,  Office Chair ,Furniture,North,3,8252,24756
+ORD1817,18-04-2026,Tanvi Chaudhary,Water Bottle,Accessories,Central,3,304,912
+ORD1122,2026-09-15,Harsh Singh,Study Table,Furniture,Central,2,6113,12226
+ORD1788,2026-09-28,Shreya Chaudhary,Water Bottle,Accessories,Central,1,850,850
+ORD1061,01/08/2026,Meera Desai,Shoes,Clothing,west,3,3383,10149
+ORD1569,2026-03-16,Meera Gupta,SHOES,clothing,Central,5,3689,18945
+ORD2062,18/10/2026,Komal Shah,Office Chair,FURNITURE,North,3,11993,35979
+ORD1114,10/02/2026,shreya mehta,Jeans,Clothing,CENTRAL,4,1168,4672
+ORD2106,2026-09-03,Sanjay Kumar,Backpack,Accessories,NORTH,2,1351,2702
+ORD1445,2026-11-13,Pooja Nair,BACKPACK,Accessories,South,,1547,6188
+ORD2072,25-04-2026,Kavita Patel,Smart Watch,Electronics,west,3,6065,18195
+ORD1258,24-09-2026,Nikhil Reddy,Shoes,CLOTHING,West,4,2490,9960
+ORD1830,10/05/2026,Aditya Patel,Electric Kettle,Home Appliances,Central,1,1714,1714
+ORD1857,11-07-2026,Meera Shah,  T-Shirt ,Clothing,WEST,1,1209,1209
+ORD1281,18/07/2026,Tanvi Reddy,Shoes,Clothing,central,4,"₹1,491",5964
+ORD1218,2026-08-25,TANVI KUMAR,Mixer Grinder,Home Appliances,North,1,"₹4,545",4545
+ORD1983,2026-08-20,Karan Iyer,Backpack,ACCESSORIES,West,4,1748,6992
+ORD1515,2026-08-07,Priya Mistry,Study Table,Furniture,East,3,11111,33333
+ORD1505,16-09-2026,  Amit Gupta ,SMARTPHONE,ELECTRONICS,West,2,12175,24350
+ORD1354,18/08/2026,aarav patel,jeans,clothing,East,4,,6944
+ORD1871,2026-06-23,  Komal Desai ,Study Table,Furniture,west,2,10003,"₹20,006"
+ORD1584,2026-06-10,DIVYA KHAN,Mixer Grinder,home appliances,South,1,5289,5289
+ORD1762,2026-04-13,Arjun Chaudhary,Office Chair,Furniture,  West ,3,14399,43197
+ORD1713,13-01-2026,Nisha Kumar,headphones,ELECTRONICS,West,4,3341,13364
+ORD1907,2026-03-15,isha verma,t-shirt,Clothing,north,2,1026,2052
+ORD1760,13-09-2026,meera reddy,Smart Watch,ELECTRONICS,South,1,7448,7448
+ORD1133,2026-10-23,Nisha Patel,Electric Kettle,Home Appliances,central,5,1442,7210
+ORD1632,2026-10-22,Isha Kumar,  Laptop ,Electronics,WEST,3,56869,170607
+ORD1867,2026-05-03,Meera Shah,Study Table,Furniture,East,2,11499,"₹22,998"
+ORD1755,19-09-2026,Varun Rathod,Office Chair,Furniture,South,1,8942,8942
+ORD1925,25/01/2026,Sanjay Joshi,T-Shirt,Clothing,South,4,782,3128
+ORD2102,26-02-2026,Aarav Khan,LAPTOP,Electronics,North,1,66359,66359
+ORD1831,15-01-2026,Yash Kumar,  Smart Watch ,Electronics,  South ,3,2311,6933
+ORD1744,05/01/2026,,PEN SET,Stationery,  West ,1,297,297
+ORD2101,2026-05-08,Varun Patel,STUDY TABLE,FURNITURE,South,3,5964,17892
+ORD1256,11-08-2026,DIVYA IYER,Headphones,  Electronics ,West,5,1529,7645
+ORD1121,29-07-2026,Rohan Kumar,Electric Kettle,Home Appliances,East,4,1975,7900
+ORD1512,2026-10-19,Vikram Patel,Mixer Grinder,Home Appliances,EAST,3,5160,"₹15,480"
+ORD1067,29/01/2026,Pooja Nair,LAPTOP,  Electronics ,,2,46507,93014
+ORD1585,2026-06-23,Divya Khan,Electric Kettle,  Home Appliances ,WEST,3,2248,6744
+ORD1455,25-07-2026,HARSH DESAI,Smart Watch,Electronics,West,1,4522,4522
+ORD1016,30-11-2026,Harsh Sharma,MIXER GRINDER,Home Appliances,  North ,1,3301,3301
+ORD1325,24/05/2026,Anjali Solanki,Pen Set,Stationery,South,4,336,1344
+ORD1535,2026-11-26,Yash Rathod,Office Chair,Furniture,CENTRAL,2,11617,23234
+ORD1655,12/04/2026,Isha Joshi,Notebook,Stationery,North,2,88,176
+ORD1702,20/10/2026,Harsh Sharma,Study Table,Furniture,Central,2,11155,22310
+ORD1220,21/10/2026,HARSH IYER,MIXER GRINDER,home appliances,West,2,"₹2,913",5826
+ORD1577,18-07-2026,Kunal Mistry,Headphones,Electronics,East,5,1684,8420
+ORD1260,25-02-2026,Harsh Sharma,Smartphone,ELECTRONICS,North,1,31461,31461
+ORD2087,2026-06-30,Amit Shah,Headphones,Electronics,Central,1,2458,2458
+ORD1468,2026-01-22,  Sneha Patel ,electric kettle,  Home Appliances ,  Central ,4,2450,9800
+ORD1845,20-03-2026,Riya Nair,Water Bottle,Accessories,North,2,391,782
+ORD1046,19/04/2026,Tanvi Joshi,Notebook,STATIONERY,east,4,126,504
+ORD1873,07-06-2026,Anjali Solanki,Pen Set,STATIONERY,east,3,515,1545
+ORD2141,16-01-2026,Sneha Reddy,study table,Furniture,West,1,7418,7418
+ORD1175,09-08-2026,shreya kumar,Notebook,Stationery,east,3,192,576
+ORD1908,23/10/2026,Kunal Kumar,  Mixer Grinder ,Home Appliances,East,,6758,20274
+ORD1126,09-07-2026,RIYA SINGH,  Pen Set ,Stationery,East,2,354,708
+ORD1341,18-02-2026,ISHA SHAH,Smartphone,Electronics,West,2,18526,37052
+ORD1124,2026-01-15,Priya Solanki,Notebook,Stationery,east,1,224,224
+ORD1383,24/10/2026,Komal Patel,Study Table,Furniture,  North ,3,11459,34377
+ORD2014,2026-10-22,Arjun Rathod,Smartphone,Electronics,South,1,29025,29025
+ORD1473,2026-08-16,Riya Khan,Mixer Grinder,Home Appliances,East,3,5054,15162
+ORD1982,10-06-2026,Nisha Shah,Electric Kettle,Home Appliances,South,4,1513,"₹6,052"
+ORD1332,2026-09-26,sneha joshi,smartphone,electronics,Central,2,12863,25726
+ORD1742,2026-02-15,Komal Iyer,Water Bottle,Accessories,North,2,667,1334
+ORD1253,10/07/2026,Manish Gupta,Shoes,  Clothing ,West,3,3021,9063
+ORD1866,2026-11-09,Anjali Solanki,Water Bottle,Accessories,West,3,322,1466
+ORD1111,30-06-2026,RAHUL MEHTA,Notebook,Stationery,  West ,1,114,114
+ORD1987,29/09/2026,Rahul Nair,Smart Watch,ELECTRONICS,South,1,6906,6906
+ORD1289,13/01/2026,Varun Reddy,Headphones,electronics,north,2,"₹4,058","₹8,116"
+ORD1053,16-05-2026,Rohan Mehta,Sofa,  Furniture ,south,1,38496,38596
+ORD1320,2026-07-01,YASH SOLANKI,Study Table,furniture,east,2,11806,23612
+ORD1154,2026-05-29,harsh solanki,Smartphone,Electronics,East,3,16591,49773
+ORD1532,2026-08-04,Karan Khan,T-Shirt,Clothing,West,5,654,3270
+ORD1056,2026-01-14,neha solanki,  Notebook ,Stationery,Central,3,234,702
+ORD1435,2026-01-28,  Sneha Kumar ,Mixer Grinder,HOME APPLIANCES,west,3,4203,12609
+ORD1267,19-10-2026,Sanjay Mehta,Water Bottle,Accessories,Central,4,903,4112
+ORD1629,26-04-2026,Nisha Patel,Notebook,STATIONERY,  South ,2,119,238
+ORD1794,19/11/2026,Nisha Khan,Pen Set,Stationery,East,4,379,1516
+ORD1751,29/01/2026,Harsh Singh,Mixer Grinder,HOME APPLIANCES,East,1,2944,2944
+ORD2118,28-04-2026,Harsh Mehta,Water Bottle,Accessories,East,4,410,1640
+ORD1736,19-01-2026,Arjun Desai,T-Shirt,Clothing,NORTH,1,616,616
+ORD1869,2026-07-17,Tanvi Khan,Water Bottle,Accessories,East,4,831,3324
+ORD1391,14/02/2026,yash desai,  Smartphone ,Electronics,East,2,20896,41792
+ORD1565,18/01/2026,Rahul Verma,Smart Watch,  Electronics ,  South ,1,"₹2,699",2699
+ORD1291,2026-11-07,Kavita Das,SMART WATCH,Electronics,West,3,4373,13119
+ORD1243,02-08-2026,Aditya Verma,Mixer Grinder,Home Appliances,  South ,2,5127,10254
+ORD1930,25-04-2026,neha desai,Jeans,Clothing,South,4,1052,4208
+ORD1469,2026-10-28,Anjali Nair,Smart Watch,ELECTRONICS,North,1,"₹6,928",6928
+ORD1200,20-04-2026,Nisha Kumar,STUDY TABLE,FURNITURE,West,2,11209,22418
+ORD1035,16/09/2026,harsh rathod,notebook,Stationery,West,5,193,965
+ORD2017,2026-02-06,Arjun Das,sofa,Furniture,NORTH,3,24085,72255
+ORD1263,2026-01-02,  Isha Verma ,Electric Kettle,Home Appliances,  North ,2,1576,3152
+ORD1708,2026-08-04,NEHA DAS,Smartphone,Electronics,Central,2,33879,67758
+ORD1440,21-04-2026,meera das,Water Bottle,accessories,East,4,₹833,3332
+ORD1003,23-01-2026,Sanjay Rathod,Pen Set,Stationery,North,3,459,1377
+ORD1136,2026-04-09,arjun rathod,JEANS,Clothing,east,4,2248,8992
+ORD1780,01/06/2026,Manish Iyer,T-Shirt,Clothing,NORTH,5,1288,6440
+ORD1717,2026-05-11,,Laptop,Electronics,  North ,3,50190,150570
+ORD1752,2026-09-22,riya chaudhary,smartphone,Electronics,  South ,1,34989,34989
+ORD1397,2026-06-20,VARUN RATHOD,Mixer Grinder,Home Appliances,North,2,5412,10824
+ORD1358,06-01-2026,KUNAL IYER,T-Shirt,clothing,  North ,5,1264,"₹6,320"
+ORD1264,22/08/2026,arjun das,Jeans,clothing,North,2,"₹2,318",4636
+ORD1770,01-10-2026,Simran Iyer,Laptop,Electronics,NORTH,1,70349,"₹70,349"
+ORD1588,08-07-2026,  Aarav Mehta ,Headphones,Electronics,  East ,1,2861,2861
+ORD1308,29/11/2026,Nikhil Khan,Laptop,Electronics,East,3,74391,223173
+ORD1276,2026-03-07,Amit Parmar,Study Table,Furniture,central,3,6844,20532
+ORD1669,29-07-2026,Kavita Reddy,jeans,clothing,  North ,2,2477,"₹4,954"
+ORD1018,27/10/2026,  Nikhil Mistry ,  Notebook ,Stationery,South,1,₹94,94
+ORD2139,16-02-2026,isha shah,Sofa,Furniture,West,3,25900,
+ORD1288,18-04-2026,Aditya Shah,Laptop,Electronics,West,1,65543,65543
+ORD2075,18/01/2026,Anjali Iyer,Shoes,Clothing,South,4,2158,"₹8,632"
+ORD1809,02-02-2026,Priya Mistry,Pen Set,stationery,South,5,542,2710
+ORD1806,04/11/2026,Isha Desai,  Office Chair ,Furniture,north,2,12924,25848
+ORD1583,2026-09-20,Simran Iyer,Laptop,Electronics,South,3,60466,181398
+ORD1185,2026-10-28,pooja nair,Backpack,  Accessories ,,4,2050,8200
+ORD1206,14/02/2026,Sneha Das,  T-Shirt ,Clothing,Central,2,558,1116
+ORD1361,15-06-2026,KOMAL SOLANKI,Headphones,Electronics,North,4,2089,8356
+ORD1578,23-11-2026,Aditya Patel,jeans,Clothing,South,4,2189,8756
+ORD1307,2026-02-19,  Meera Parmar ,Water Bottle,ACCESSORIES,Central,5,₹452,2260
+ORD1213,12-07-2026,Nisha Gupta,Laptop,ELECTRONICS,north,3,69868,209604
+ORD2067,2026-08-10,Divya Chaudhary,Smartphone,Electronics,North,2,26274,52548
+ORD1618,22-06-2026,divya reddy,Jeans,Clothing,East,4,1994,7976
+ORD1933,01-09-2026,Rahul Singh,Office Chair,furniture,central,3,6582,19746
+ORD1367,2026-05-22,Aditya Joshi,shoes,Clothing,West,5,2266,11830
+ORD1028,2026-05-14,manish joshi,Notebook,Stationery,North,1,87,87
+ORD2099,2026-05-02,Divya Shah,Sofa,Furniture,Central,3,34143,102429
+ORD1427,20/11/2026,nisha shah,Pen Set,Stationery,South,1,₹399,₹399
+ORD1691,08-03-2026,Isha Singh,NOTEBOOK,Stationery,East,3,180,540
+ORD1779,23/09/2026,  Anjali Iyer ,Water Bottle,Accessories,  West ,5,885,4425
+ORD1884,14/09/2026,Rahul Mistry,T-SHIRT,CLOTHING,West,3,717,2151
+ORD2190,18/08/2026,Priya Sharma,  Smart Watch ,Electronics,Central,4,3949,15796
+ORD1602,24-11-2026,neha mistry,Mixer Grinder,Home Appliances,Central,3,5631,16793
+ORD1076,20/02/2026,Shreya Khan,Office Chair,  Furniture ,East,3,"₹11,796",35388
+ORD1439,2026-06-25,Yash Gupta,Mixer Grinder,Home Appliances,central,1,,5925
+ORD1406,10-08-2026,MANISH IYER,SHOES,CLOTHING,East,2,1426,2852
+ORD1510,27-09-2026,Anjali Khan,sofa,Furniture,NORTH,1,37121,37121
+ORD1897,05/02/2026,Simran Reddy,office chair,Furniture,South,2,13847,27694
+ORD2084,2026-08-08,rahul desai,Sofa,Furniture,West,3,"₹18,465",55395
+ORD1703,2026-08-23,Meera Reddy,Notebook,Stationery,North,2,83,166
+ORD1279,2026-09-25,Aarav Iyer,Shoes,Clothing,SOUTH,1,"₹3,029","₹3,029"
+ORD1915,25/09/2026,  Yash Chaudhary ,Backpack,Accessories,WEST,4,1406,5624
+ORD1066,01-05-2026,Isha Gupta,Smartphone,Electronics,South,1,32232,32232
+ORD1248,24/08/2026,  Vikram Das ,Water Bottle,Accessories,East,,684,2052
+ORD1086,08-08-2026,Kunal Parmar,Jeans,  Clothing ,central,2,2174,4348
+ORD1371,2026-04-05,,Sofa,Furniture,Central,1,21498,21498
+ORD1266,20/05/2026,Varun Chaudhary,  Backpack ,Accessories,WEST,4,1618,6472
+ORD1215,02/05/2026,arjun reddy,  Water Bottle ,ACCESSORIES,West,2,977,1954
+ORD1825,2026-04-29,Rohan Parmar,  Sofa ,Furniture,South,1,23508,23408
+ORD1784,2026-11-04,POOJA SINGH,Pen Set,Stationery,,1,426,426
+ORD1231,2026-07-12,  Harsh Chaudhary ,Backpack,accessories,central,5,1518,7590
+ORD1238,2026-03-30,VIKRAM SHAH,Office Chair,FURNITURE,South,2,"₹6,969","₹13,938"
+ORD1183,27-07-2026,Anjali Mehta,Water Bottle,  Accessories ,WEST,2,772,1544
+ORD2179,2026-08-14,POOJA MEHTA,Smartphone,Electronics,  South ,3,34782,104346
+ORD1110,23-01-2026,amit nair,Laptop,  Electronics ,East,2,57794,115588
+ORD1286,25-11-2026,Komal Parmar,Pen Set,Stationery,South,2,378,756
+ORD1956,13-04-2026,PRIYA IYER,STUDY TABLE,Furniture,West,2,9735,19470
+ORD1840,18/01/2026,Varun Singh,Backpack,  Accessories ,East,5,2147,"₹10,735"
+ORD1520,07/09/2026,Shreya Parmar,  Backpack ,ACCESSORIES,EAST,5,2146,10730
+ORD1242,18/05/2026,Aarav Reddy,T-Shirt,clothing,east,4,549,2196
+ORD1323,17-01-2026,pooja iyer,  Water Bottle ,Accessories,South,5,788,3940
+ORD1425,02/01/2026,Varun Chaudhary,Headphones,Electronics,North,2,3211,6422
+ORD1237,18-07-2026,Divya Rathod,T-Shirt,  Clothing ,West,1,1065,1065
+ORD1311,15/04/2026,Riya Rathod,Jeans,Clothing,West,4,2392,9568
+ORD1310,12-07-2026,vikram reddy,Smart Watch,Electronics,West,1,6256,6256
+ORD1100,12-07-2026,Tanvi Reddy,Headphones,Electronics,South,5,2267,11335
+ORD1815,02-09-2026,Sneha Gupta,T-SHIRT,Clothing,East,3,956,2868
+ORD1298,06-10-2026,Meera Kumar,SMARTPHONE,Electronics,  East ,2,30074,60148
+ORD1236,14/08/2026,  Arjun Desai ,Mixer Grinder,Home Appliances,East,3,2864,8592
+ORD1191,20/11/2026,Anjali Parmar,Pen Set,Stationery,SOUTH,5,590,2950
+ORD2024,2026-03-26,Karan Parmar,Mixer Grinder,Home Appliances,Central,1,"₹3,450",3450
+ORD1041,2026-11-29,kunal patel,Smartphone,  Electronics ,North,1,23467,23367
+ORD1170,27/04/2026,Riya Iyer,jeans,clothing,  West ,4,1921,7684
+ORD1963,29/07/2026,Aditya Gupta,Pen Set,Stationery,South,5,387,1935
+ORD1852,11-11-2026,Simran Das,Jeans,Clothing,West,5,"₹1,403",7015
+ORD2181,22-09-2026,  Vikram Chaudhary ,Office Chair,Furniture,North,2,,14240
+ORD1011,2026-05-03,Neha Solanki,Smart Watch,ELECTRONICS,North,3,"₹4,972",14916
+ORD1403,27-11-2026,Priya Verma,  Backpack ,ACCESSORIES,SOUTH,4,1469,5876
+ORD1117,2026-08-16,Manish Kumar,  Mixer Grinder ,HOME APPLIANCES,Central,2,5537,11074
+ORD1395,14-10-2026,Sneha Shah,smart watch,electronics,  Central ,5,2123,10615
+ORD2048,2026-07-06,Kunal Desai,sofa,Furniture,north,2,19189,38378
+ORD1568,04-09-2026,shreya das,Jeans,Clothing,South,4,1726,6904
+ORD1979,2026-06-14,ANJALI IYER,headphones,Electronics,central,2,1769,3538
+ORD1408,06/11/2026,Shreya Mehta,OFFICE CHAIR,Furniture,West,2,11812,23624
+ORD1621,01-09-2026,Simran Singh,Headphones,Electronics,West,4,2425,
+ORD1190,2026-06-02,  Sanjay Joshi ,Water Bottle,ACCESSORIES,East,2,403,₹806
+ORD1050,28-01-2026,Kavita Kumar,Office Chair,Furniture,west,1,9493,"₹9,493"
+ORD1714,27/01/2026,Rohan Kumar,Backpack,  Accessories ,north,3,2376,7128
+ORD1343,2026-01-05,Manish Chaudhary,Smart Watch,Electronics,Central,1,5241,5241
+ORD2183,18/05/2026,Anjali Mistry,Study Table,FURNITURE,west,2,9612,
+ORD1306,27-03-2026,ISHA REDDY,  Study Table ,Furniture,West,2,12368,"₹24,736"
+ORD1047,04-05-2026,Meera Chaudhary,water bottle,Accessories,West,5,799,"₹3,995"
+ORD1192,17-05-2026,Yash Singh,Shoes,CLOTHING,South,5,2484,12420
+ORD2169,2026-01-23,divya joshi,  Backpack ,Accessories,  East ,5,1401,7005
+ORD1431,22-10-2026,KARAN REDDY,BACKPACK,Accessories,South,1,1463,1463
+ORD1334,22-11-2026,Divya Mistry,Study Table,Furniture,central,3,11479,34437
+ORD1711,07-03-2026,  Amit Mehta ,Smartphone,Electronics,West,2,30935,61870
+ORD1137,2026-05-28,Manish Rathod,PEN SET,  Stationery ,West,3,436,1308
+ORD1943,21/02/2026,Vikram Parmar,Study Table,Furniture,South,1,12493,12493
+ORD1225,10-09-2026,  Kavita Mehta ,Office Chair,Furniture,West,1,"₹14,224","₹14,224"
+ORD1657,25/05/2026,rohan khan,  Water Bottle ,accessories,South,3,790,2370
+ORD2176,23/07/2026,kunal parmar,Office Chair,Furniture,North,3,10362,31086
+ORD2173,06-10-2026,Aditya Khan,Electric Kettle,Home Appliances,west,5,2338,11690
+ORD1168,2026-10-28,Kunal Iyer,Notebook,Stationery,North,2,84,168
+ORD1795,31/10/2026,isha das,Office Chair,furniture,West,3,5126,15378
+ORD1484,16/04/2026,MEERA MISTRY,Smart Watch,Electronics,  East ,3,7658,
+ORD1619,2026-02-21,Sanjay Iyer,Pen Set,stationery,South,3,₹597,1791
+ORD1570,2026-04-11,Aditya Shah,Smartphone,Electronics,North,2,25830,51660
+ORD1036,21/05/2026,ROHAN GUPTA,electric kettle,Home Appliances,South,2,2182,4364
+ORD1414,31/03/2026,Tanvi Desai,Office Chair,Furniture,West,2,12316,24632
+ORD1083,31/07/2026,Harsh Das,Water Bottle,ACCESSORIES,West,2,761,"₹1,522"
+ORD1125,27/07/2026,Sanjay Verma,SHOES,Clothing,north,2,3277,6554
+ORD1808,2026-11-17,  Shreya Parmar ,Study Table,Furniture,East,1,12781,12781
+ORD2096,21/01/2026,  Komal Khan ,Shoes,Clothing,  North ,4,1710,6840
+ORD1485,25/01/2026,Manish Iyer,Sofa,furniture,South,2,27416,
+ORD1379,2026-03-18,Simran Kumar,Study Table,furniture,SOUTH,3,9490,"₹28,470"
+ORD1732,20-03-2026,Sneha Kumar,NOTEBOOK,Stationery,  South ,4,159,636
+ORD2054,07-11-2026,Varun Iyer,Mixer Grinder,HOME APPLIANCES,East,2,6756,13512
+ORD1763,2026-02-19,  Priya Kumar ,LAPTOP,Electronics,North,3,65614,196842
+ORD1432,2026-10-25,  Karan Singh ,  Study Table ,Furniture,Central,1,11186,11186
+ORD1716,2026-03-24,  Kavita Sharma ,Notebook,Stationery,South,4,242,968
+ORD1898,05/03/2026,AARAV DAS,Laptop,Electronics,  South ,2,49499,98998
+ORD2166,2026-02-15,Komal Reddy,  Sofa ,Furniture,  East ,1,32872,32872
+ORD2037,2026-07-11,amit chaudhary,  Notebook ,STATIONERY,East,4,126,504
+ORD2032,2026-10-15,Varun Kumar,Laptop,electronics,North,1,58674,58674
+ORD2063,10-02-2026,,Study Table,Furniture,Central,1,12084,12084
+ORD1954,19/01/2026,Meera Singh,Sofa,furniture,North,3,22165,66495
+ORD2002,2026-04-15,SNEHA PATEL,Mixer Grinder,,West,2,6691,13382
+ORD2136,12-10-2026,NIKHIL MISTRY,Smart Watch,Electronics,South,1,5016,5016
+ORD1544,04-03-2026,Pooja Verma,Study Table,Furniture,North,1,12007,12007
+ORD1092,2026-06-16,Tanvi Parmar,smart watch,Electronics,West,1,5317,5317
+ORD1078,17-04-2026,vikram desai,Sofa,Furniture,East,3,20248,60744
+ORD1355,22-05-2026,Nikhil Rathod,LAPTOP,Electronics,Central,3,70281,210843
+ORD1386,2026-04-10,Sneha Sharma,T-Shirt,Clothing,West,3,1224,3672
+ORD2123,2026-11-22,  Nikhil Kumar ,Office Chair,Furniture,Central,3,8611,25833

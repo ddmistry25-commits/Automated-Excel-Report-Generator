@@ -1,0 +1,14 @@
+# Virtual environment (everyone creates their own with: python3 -m venv venv)
+venv/
+.venv/
+
+# Python cache files (created automatically, not needed)
+__pycache__/
+*.pyc
+
+# Excel's temporary lock files (created while a file is open)
+~$*.xlsx
+
+# Mac / editor files
+.DS_Store
+.vscode/
