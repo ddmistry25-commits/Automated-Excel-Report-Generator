@@ -12,8 +12,10 @@ A Python project that takes a **messy sales data file**, cleans it, analyses it,
 2. **Cleans** the data:
    - translates different column names into standard ones (e.g. `Qty` → `Quantity`)
    - removes exact duplicate rows
-   - fills missing values (customer, region, price, quantity, total)
-   - converts dates written in 3 different formats into one real date
+   - fills missing values (customer, region, category, price, quantity, total)
+   - converts dates written in 4 different formats into one real date
+   - removes ₹ signs and commas from numbers (`₹49,192` → `49192`)
+   - corrects totals that do not equal Quantity x Price
    - fixes messy text (extra spaces, random CAPITAL/small letters)
 3. **Analyses** the clean data with Pandas `groupby`:
    - total sales and other KPIs
@@ -34,16 +36,16 @@ The report is formatted with bold coloured headers, borders, striped rows, ₹ c
 
 ---
 
-## Sample data
+## Data
 
-There is no real company data, so `src/generate_data.py` creates realistic **messy** sample data:
+The report in `output/` was made from **`data/raw/raw_sales_data.csv`**, a messy sales file with:
 
-- **1,245 rows** = 1,200 unique orders + **45 exact duplicate rows**
-- Missing values in Customer Name, Region, Quantity, Price and Total Sales
-- Dates in 3 formats: `2024-03-05`, `05/03/2024`, `05-Mar-2024`
-- Messy text such as `"  north "`, `"ELECTRONICS"`, `"aarav shah"`
-
-The random generator uses a fixed **seed**, so everyone gets exactly the same file.
+- **1,245 rows**, including **45 exact duplicate rows**
+- Missing values in Customer Name, Category, Region, Quantity, Price and Total Sales
+- Dates in 3 formats: `2026-03-05`, `05/03/2026`, `05-03-2026`
+- Money written as text, such as `₹49,192`
+- Totals that do not equal Quantity x Price
+- Messy text such as `"  Karan Iyer "`, `"STATIONERY"`, `"west"`
 
 ### Cleaning results (from the Data Cleaning Log)
 
@@ -51,9 +53,16 @@ The random generator uses a fixed **seed**, so everyone gets exactly the same fi
 |---|---|
 | Rows in raw file | 1,245 |
 | Duplicate rows removed | 45 |
-| Dates converted (3 formats) | 380 + 399 + 421 |
-| Missing values filled | 30 + 25 + 18 + 20 + 15 |
+| ₹ signs and commas removed (Price + Total Sales) | 115 + 112 |
+| Dates converted (3 formats) | 405 + 386 + 409 |
+| Missing values filled | 83 |
+| Wrong totals corrected | 46 |
 | Rows in cleaned data | 1,200 |
+
+### Generate your own sample data
+
+`src/generate_data.py` creates a separate messy file, `data/raw/messy_sales_data.csv`, with 1,245 rows and 45 duplicates.
+It uses a fixed random **seed**, so everyone gets the same values.
 
 ---
 
@@ -63,7 +72,7 @@ The random generator uses a fixed **seed**, so everyone gets exactly the same fi
 Automated-Excel-Report-Generator/
 ├── data/
 │   └── raw/
-│       └── messy_sales_data.csv   # messy input (created by generate_data.py)
+│       └── raw_sales_data.csv     # the messy input file
 ├── output/
 │   ├── Sales_Report.xlsx          # the final report (created by main.py)
 │   └── cleaned_sales_data.csv     # the cleaned data as a plain CSV file
@@ -74,7 +83,6 @@ Automated-Excel-Report-Generator/
 │   └── create_report.py           # Excel sheets, formatting and charts
 ├── main.py                        # runs everything: clean -> analyse -> report
 ├── requirements.txt               # libraries needed
-├── INTERVIEW_QUESTIONS.md         # interview practice for this project
 └── README.md
 ```
 
@@ -94,14 +102,18 @@ source venv/bin/activate          # Windows: venv\Scripts\activate
 # 3. Install the libraries
 pip install -r requirements.txt
 
-# 4. Create the messy sample data (or put your own file in data/raw/)
-python src/generate_data.py
-
-# 5. Build the report
-python main.py
+# 4. Build the report from the included file
+python main.py data/raw/raw_sales_data.csv
 ```
 
 Open `output/Sales_Report.xlsx` to see the report. The cleaned data is also saved on its own as `output/cleaned_sales_data.csv`.
+
+To try it on freshly generated sample data instead (this replaces the files in `output/`):
+
+```bash
+python src/generate_data.py
+python main.py
+```
 
 To use **your own file**, give its path (CSV or Excel):
 
